@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Annuri Rossita, Ph.D. — Climate & Land-Use Researcher (NIES)</title>
+  <meta name="description" content="Curriculum Vitae and research portfolio of Annuri Rossita, Postdoctoral Researcher at National Institute for Environmental Studies (NIES), Tsukuba, Japan.">
+  <meta property="og:title" content="Annuri Rossita — NIES Researcher CV">
+  <meta property="og:description" content="Land-based climate change mitigation, AFOLU, tropical peatland management, AIM/CGE modeling, and sustainable food systems.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+  <style>
+    :root {
+      --bg: #f2f6f2;
+      --surface: #fbfdfb;
+      --surface-2: #e3ebe3;
+      --ink: #16241b;
+      --muted: #44594b;
+      --line: rgba(27, 67, 50, 0.14);
+      --accent: #1b5e3c;
+      --accent-soft: rgba(27, 94, 60, 0.11);
+      --accent-2: #5c8a2f;
+      --earth: #a66a38;
+      --glow: rgba(27, 94, 60, 0.18);
+      --radius: 20px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    [data-theme="dark"] {
+      --bg: #08110c;
+      --surface: #0f1d15;
+      --surface-2: #172b20;
+      --ink: #e4f0e7;
+      --muted: #90ab99;
+      --line: rgba(144, 171, 153, 0.16);
+      --accent: #52b788;
+      --accent-soft: rgba(82, 183, 136, 0.15);
+      --accent-2: #d4a373;
+      --earth: #c89f72;
+      --glow: rgba(82, 183, 136, 0.22);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 8%, color-mix(in srgb, var(--accent) 9%, transparent) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, color-mix(in srgb, var(--accent-2) 9%, transparent) 0%, transparent 38%),
+        radial-gradient(color-mix(in srgb, var(--accent) 8%, transparent) 1px, transparent 1px);
+      background-size: auto, auto, 28px 28px;
+      color: var(--ink);
+      line-height: 1.65;
+      transition: background 350ms var(--ease), color 350ms var(--ease);
+    }
+
+    /* Casual drag & selection deterrence for images only */
+    img, .photo-frame, .dock-avatar, dialog.photo-modal img {
+      -webkit-user-drag: none;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    /* === Botanical Pop-Up Side Accents === */
+    .flora-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 40;
+      overflow: hidden;
+    }
+
+    .flora {
+      position: absolute;
+      bottom: -8px;
+      width: clamp(130px, 14vw, 220px);
+      height: auto;
+      opacity: 0;
+      color: var(--accent);
+      filter: drop-shadow(0 12px 24px color-mix(in srgb, var(--accent) 22%, transparent));
+      transform-origin: bottom center;
+      transition: color 350ms var(--ease);
+    }
+
+    .flora-left {
+      left: -18px;
+      animation:
+        floraPopLeft 950ms cubic-bezier(0.22, 1, 0.36, 1) 250ms forwards,
+        floraSwayLeft 7s ease-in-out 1.2s infinite;
+    }
+
+    .flora-right {
+      right: -18px;
+      transform-origin: bottom center;
+      animation:
+        floraPopRight 950ms cubic-bezier(0.22, 1, 0.36, 1) 450ms forwards,
+        floraSwayRight 8s ease-in-out 1.4s infinite;
+    }
+
+    .flora .leaf-alt { color: var(--accent-2); }
+
+    @keyframes floraPopLeft {
+      from { opacity: 0; transform: translate(-28px, 60px) scale(0.82) rotate(-8deg); }
+      to   { opacity: 0.92; transform: translate(0, 0) scale(1) rotate(0deg); }
+    }
+
+    @keyframes floraPopRight {
+      from { opacity: 0; transform: translate(28px, 60px) scaleX(-0.82) scaleY(0.82) rotate(-8deg); }
+      to   { opacity: 0.92; transform: translate(0, 0) scaleX(-1) scaleY(1) rotate(0deg); }
+    }
+
+    @keyframes floraSwayLeft {
+      0%, 100% { transform: rotate(0deg); }
+      50%      { transform: rotate(2.5deg); }
+    }
+
+    @keyframes floraSwayRight {
+      0%, 100% { transform: scaleX(-1) rotate(0deg); }
+      50%      { transform: scaleX(-1) rotate(2.5deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .flora-left { animation: none; opacity: 0.9; transform: none; }
+      .flora-right { animation: none; opacity: 0.9; transform: scaleX(-1); }
+    }
+
+    @media (max-width: 1200px) {
+      .flora-layer { display: none; }
+    }
+
+    .progress-rail {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%; z-index: 90;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      transition: width 80ms linear;
+    }
+
+    .dock {
+      position: sticky; top: 14px; z-index: 70; max-width: 1180px; margin: 14px auto 0;
+      padding: 10px 16px; border-radius: 999px;
+      background: color-mix(in srgb, var(--surface) 84%, transparent);
+      backdrop-filter: blur(14px); border: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      box-shadow: 0 12px 32px -16px var(--glow);
+    }
+
+    .dock-brand {
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none; color: var(--ink); font-weight: 700; font-size: 0.92rem; white-space: nowrap;
+    }
+    .dock-avatar {
+      width: 30px; height: 30px; border-radius: 50%; object-fit: cover;
+      border: 1.5px solid var(--accent); background: var(--surface-2);
+    }
+
+    .dock-nav { display: flex; flex-wrap: wrap; gap: 4px; }
+    .dock-nav a {
+      text-decoration: none; color: var(--muted); font-size: 0.84rem; font-weight: 600;
+      padding: 6px 11px; border-radius: 999px; transition: background 200ms ease, color 200ms ease;
+    }
+    .dock-nav a:hover, .dock-nav a.active { background: var(--accent-soft); color: var(--accent); }
+
+    .dock-actions { display: flex; align-items: center; gap: 8px; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+      font-size: 0.83rem; font-weight: 600; text-decoration: none; cursor: pointer;
+      transition: transform 220ms var(--ease), border-color 220ms ease, background 220ms ease;
+    }
+    .btn:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 82%, var(--accent-2)));
+      color: #f4faf5; border-color: transparent;
+      box-shadow: 0 8px 20px -10px var(--glow);
+    }
+    [data-theme="dark"] .btn-primary { color: #05140c; }
+
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 18px 96px; position: relative; z-index: 50; }
+    .hero { display: grid; grid-template-columns: 1.45fr 0.95fr; gap: 18px; margin-top: 10px; align-items: stretch; }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 26px; position: relative; overflow: hidden;
+      box-shadow: 0 10px 28px -22px var(--glow);
+    }
+
+    .hero-main::before {
+      content: ""; position: absolute; inset: -60px auto auto -60px; width: 200px; height: 200px;
+      border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--accent-2) 14%, transparent), transparent 70%); pointer-events: none;
+    }
+    .hero-main::after {
+      content: ""; position: absolute; inset: auto -90px -90px auto; width: 280px; height: 280px;
+      border-radius: 50%; background: radial-gradient(circle, var(--glow), transparent 70%); pointer-events: none;
+    }
+
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; color: var(--accent); letter-spacing: 0.06em; text-transform: uppercase; }
+    h1 { font-family: "Fraunces", Georgia, serif; font-size: clamp(2rem, 4.2vw, 3.05rem); line-height: 1.08; margin: 10px 0 12px; letter-spacing: -0.02em; }
+    .rotator { font-family: "IBM Plex Mono", monospace; font-size: 0.94rem; color: var(--accent-2); min-height: 1.6em; margin-bottom: 14px; }
+    .cursor { display: inline-block; animation: blink 1s steps(2) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 20px; }
+    .metric {
+      background: var(--surface-2); border: 1px solid color-mix(in srgb, var(--accent) 12%, transparent);
+      border-radius: 14px; padding: 12px 14px;
+    }
+    .metric strong { display: block; font-size: 1.2rem; font-family: "Fraunces", serif; color: var(--accent); }
+    .metric span { font-size: 0.76rem; color: var(--muted); }
+
+    .profile-side { display: flex; flex-direction: column; gap: 14px; justify-content: space-between; }
+    .photo-frame { display: flex; gap: 14px; align-items: center; }
+    .photo-frame img {
+      width: 96px; height: 96px; border-radius: 18px; object-fit: cover;
+      border: 2px solid color-mix(in srgb, var(--accent) 35%, transparent); cursor: zoom-in; flex-shrink: 0; background: var(--surface-2);
+    }
+    .mail-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 0.83rem; margin-top: 2px; }
+    .mail-row a, #contact a { color: var(--accent); text-decoration: none; }
+    .mail-row a:hover, #contact a:hover { text-decoration: underline; }
+    .copy-btn {
+      border: 1px solid var(--line); background: var(--surface-2); color: var(--muted);
+      border-radius: 6px; padding: 1px 7px; font-size: 0.72rem; cursor: pointer;
+    }
+    .copy-btn:hover { color: var(--accent); border-color: var(--accent); }
+
+    .idx-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .idx-link {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+      padding: 11px 6px; border-radius: 12px; border: 1px solid var(--line);
+      text-decoration: none; color: var(--ink); font-size: 0.74rem; font-weight: 600;
+      background: var(--surface); transition: transform 200ms var(--ease), border-color 200ms ease, color 200ms ease, background 200ms ease;
+    }
+    .idx-link:hover { transform: translateY(-2px); border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+    .idx-link i { font-size: 1.2rem; }
+
+    .group-box {
+      padding: 13px 15px; border-radius: 14px; background: var(--surface-2);
+      border-left: 3px solid var(--accent); display: grid; gap: 4px; font-size: 0.84rem;
+    }
+    .meta-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .meta-pill {
+      flex: 1 1 auto; text-align: center; padding: 8px 10px; border-radius: 12px;
+      border: 1px solid var(--line); background: color-mix(in srgb, var(--surface-2) 55%, transparent);
+      font-size: 0.78rem; color: var(--muted);
+    }
+    .meta-pill strong { color: var(--accent); font-family: "IBM Plex Mono", monospace; }
+
+    section { margin-top: 52px; scroll-margin-top: 84px; }
+    .sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+    .sec-head h2 {
+      font-family: "Fraunces", serif; font-size: 1.8rem; margin: 0;
+      display: inline-flex; align-items: center; gap: 10px;
+    }
+    .sec-head h2::before {
+      content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px 10px 2px 10px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+
+    .skill-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+      padding: 7px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; cursor: pointer;
+      transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+    .chip:hover { border-color: var(--accent); color: var(--accent); }
+    .chip.active { background: var(--accent); color: #f4faf5; border-color: transparent; }
+    [data-theme="dark"] .chip.active { color: #05140c; }
+
+    .skill-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .meter { height: 7px; border-radius: 999px; background: var(--surface-2); overflow: hidden; margin-top: 10px; }
+    .meter > i { display: block; height: 100%; width: var(--pct, 85%); background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: inherit; }
+
+    .timeline-item { position: relative; padding: 0 0 18px 22px; border-left: 2px solid color-mix(in srgb, var(--accent) 28%, transparent); }
+    .timeline-item:last-child { border-left-color: transparent; padding-bottom: 0; }
+    .timeline-item::before {
+      content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px;
+      border-radius: 2px 10px 2px 10px; background: var(--accent); transform: rotate(45deg);
+    }
+    .meta-tag { font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; color: var(--accent); }
+
+    .pub-toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; align-items: center; }
+    .pub-search {
+      flex: 1 1 240px; padding: 10px 14px; border-radius: 12px;
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit;
+    }
+    .pub-search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    .pub-status { font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; color: var(--muted); margin-bottom: 12px; }
+    .pub-item {
+      display: grid; grid-template-columns: 74px 1fr auto; gap: 14px; align-items: start;
+      padding: 16px 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface);
+      margin-bottom: 10px; transition: transform 220ms var(--ease), border-color 220ms ease, background 220ms ease;
+    }
+    .pub-item:hover { transform: translateX(4px); border-color: var(--accent); background: color-mix(in srgb, var(--surface) 94%, var(--accent-soft)); }
+    .pub-code {
+      font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; font-weight: 500;
+      color: var(--accent); background: var(--accent-soft); padding: 5px 8px; border-radius: 8px; text-align: center;
+    }
+    .pub-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+    .cite-btns { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+    .badge-if {
+      font-family: "IBM Plex Mono", monospace; font-size: 0.76rem; padding: 4px 10px; border-radius: 999px;
+      background: var(--surface-2); color: var(--accent-2); white-space: nowrap; font-weight: 600;
+    }
+
+    .cite-preview {
+      width: 100%; min-height: 156px; margin-top: 12px; padding: 12px;
+      border-radius: 12px; border: 1px solid var(--line);
+      background: var(--surface-2); color: var(--ink);
+      font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; line-height: 1.5;
+      white-space: pre-wrap; resize: vertical;
+    }
+
+    .stack-list { display: grid; gap: 12px; }
+    .stack-row { padding: 16px 20px; border-radius: 16px; border-left: 3px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+    .proto-pill {
+      display: inline-flex; align-items: center; gap: 6px; margin-top: 10px;
+      padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent);
+      font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; font-weight: 600;
+    }
+
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 600ms var(--ease), transform 600ms var(--ease); }
+    .reveal.in { opacity: 1; transform: none; }
+
+    dialog.cmd, dialog.photo-modal {
+      border: 1px solid var(--line); border-radius: 18px; padding: 18px;
+      background: var(--surface); color: var(--ink);
+    }
+    dialog.cmd { width: min(560px, 92vw); }
+    dialog.photo-modal { width: min(520px, 92vw); text-align: center; }
+    dialog.photo-modal img { width: 100%; max-height: 70vh; object-fit: contain; border-radius: 12px; }
+    dialog::backdrop { background: rgba(6, 18, 11, 0.58); backdrop-filter: blur(4px); }
+    .cmd-input {
+      width: 100%; margin-top: 12px; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); font: inherit;
+    }
+    .cmd-list { display: grid; gap: 6px; margin-top: 10px; }
+    .cmd-list a {
+      padding: 10px 12px; border-radius: 10px; color: var(--ink); text-decoration: none;
+      background: var(--surface-2); font-size: 0.9rem; border: 1px solid transparent;
+    }
+    .cmd-list a[aria-selected="true"], .cmd-list a:hover {
+      border-color: var(--accent); background: var(--accent-soft); color: var(--accent);
+    }
+
+    .toast {
+      position: fixed; right: 18px; bottom: 18px; z-index: 120;
+      padding: 10px 14px; border-radius: 12px; border: 1px solid var(--accent);
+      background: var(--surface); color: var(--ink); font-size: 0.85rem; font-weight: 600;
+      box-shadow: 0 14px 34px -12px var(--glow);
+      opacity: 0; transform: translateY(10px); pointer-events: none;
+      transition: opacity 220ms var(--ease), transform 220ms var(--ease);
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    footer {
+      max-width: 1180px; margin: 48px auto 32px; padding: 20px; border-top: 1px solid var(--line);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 0.88rem;
+      position: relative; z-index: 50;
+    }
+
+    @media (max-width: 960px) {
+      .hero, .grid-2 { grid-template-columns: 1fr; }
+      .metrics { grid-template-columns: repeat(2, 1fr); }
+      .dock-nav { display: none; }
+      .pub-item { grid-template-columns: 1fr; }
+      .pub-actions { flex-direction: row; align-items: center; flex-wrap: wrap; }
+      .cite-btns { justify-content: flex-start; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Botanical Pop-Up Side Accents -->
+  <div class="flora-layer" aria-hidden="true">
+    <svg class="flora flora-left" viewBox="0 0 220 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M22 320 C34 250, 52 175, 92 78" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      <path d="M40 245 C5 225, 4 175, 38 168 C48 202, 54 226, 40 245 Z" fill="currentColor" opacity="0.85"/>
+      <path d="M48 228 C82 212, 118 225, 126 254 C94 260, 68 250, 48 228 Z" fill="currentColor" class="leaf-alt" opacity="0.78"/>
+      <path d="M62 182 C20 162, 16 112, 54 102 C68 136, 72 162, 62 182 Z" fill="currentColor" class="leaf-alt" opacity="0.85"/>
+      <path d="M70 164 C112 142, 152 152, 162 184 C126 196, 94 186, 70 164 Z" fill="currentColor" opacity="0.9"/>
+      <path d="M84 114 C48 92, 48 48, 84 40 C96 72, 96 94, 84 114 Z" fill="currentColor" opacity="0.88"/>
+      <path d="M90 100 C128 78, 162 82, 174 112 C142 126, 112 118, 90 100 Z" fill="currentColor" class="leaf-alt" opacity="0.82"/>
+      <path d="M92 78 C78 44, 92 14, 118 8 C126 38, 116 64, 92 78 Z" fill="currentColor"/>
+    </svg>
+
+    <svg class="flora flora-right" viewBox="0 0 220 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M22 320 C34 250, 52 175, 92 78" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      <path d="M40 245 C5 225, 4 175, 38 168 C48 202, 54 226, 40 245 Z" fill="currentColor" opacity="0.85"/>
+      <path d="M48 228 C82 212, 118 225, 126 254 C94 260, 68 250, 48 228 Z" fill="currentColor" class="leaf-alt" opacity="0.78"/>
+      <path d="M62 182 C20 162, 16 112, 54 102 C68 136, 72 162, 62 182 Z" fill="currentColor" class="leaf-alt" opacity="0.85"/>
+      <path d="M70 164 C112 142, 152 152, 162 184 C126 196, 94 186, 70 164 Z" fill="currentColor" opacity="0.9"/>
+      <path d="M84 114 C48 92, 48 48, 84 40 C96 72, 96 94, 84 114 Z" fill="currentColor" opacity="0.88"/>
+      <path d="M90 100 C128 78, 162 82, 174 112 C142 126, 112 118, 90 100 Z" fill="currentColor" class="leaf-alt" opacity="0.82"/>
+      <path d="M92 78 C78 44, 92 14, 118 8 C126 38, 116 64, 92 78 Z" fill="currentColor"/>
+    </svg>
+  </div>
+
+  <div class="progress-rail" id="progressRail"></div>
+
+  <header class="dock">
+    <a class="dock-brand" href="#hero">
+      <img class="dock-avatar" src="assets/img/profile.jpg" alt="Annuri Rossita" draggable="false">
+      <span>Annuri Rossita</span>
+    </a>
+
+    <nav class="dock-nav" aria-label="Primary">
+      <a href="#education">Education</a>
+      <a href="#research">Research</a>
+      <a href="#skills">Expertise</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Talks & Lectures</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="dock-actions">
+      <button class="btn" id="cmdBtn" type="button" title="Command jump (Ctrl+K)"><i class="bi bi-command"></i></button>
+      <button class="btn" id="themeBtn" type="button" aria-label="Toggle theme"><i class="bi bi-moon-stars"></i></button>
+      <a class="btn btn-primary" href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-globe2"></i><span>NIES Profile</span></a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="card hero-main reveal">
+        <span class="kicker">NIES · Social Systems Division · Tsukuba, Japan</span>
+        <h1>Annuri Rossita, Ph.D.</h1>
+        <div class="rotator">Focus: <span id="typedTarget"></span><span class="cursor">|</span></div>
+        <p style="color:var(--muted); margin:0;">
+          Postdoctoral Researcher at the National Institute for Environmental Studies (NIES), Japan, and affiliated with
+          CCROM-SEAP, IPB University, Indonesia. Specializing in land-based climate change mitigation, AFOLU policy assessment,
+          tropical peatland ecosystem management, carbon accounting, ecosystem services valuation, and macroeconomic modeling
+          using the Asia-Pacific Integrated Model (AIM/CGE).
+        </p>
+
+        <div class="metrics">
+          <div class="metric"><strong data-count="11">11</strong><span>Publications</span></div>
+          <div class="metric"><strong data-count="3">3</strong><span>Degrees (IPB)</span></div>
+          <div class="metric"><strong data-count="2">2</strong><span>Recent 2026 Talks</span></div>
+          <div class="metric"><strong data-count="2026">2026</strong><span>Latest Papers</span></div>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:20px;">
+          <a class="btn btn-primary" href="#publications"><i class="bi bi-journal-text"></i> View Publications</a>
+          <a class="btn" href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-building"></i> NIES Directory</a>
+          <a class="btn" href="https://www.researchgate.net/profile/Annuri-Rossita" target="_blank" rel="noopener noreferrer"><i class="ai ai-researchgate-square"></i> ResearchGate</a>
+        </div>
+      </div>
+
+      <aside class="card profile-side reveal">
+        <div class="photo-frame">
+          <img id="profilePhoto" src="assets/img/profile.jpg" alt="Profile photo of Annuri Rossita" draggable="false">
+          <div style="min-width:0;">
+            <div class="kicker">Location & Contacts</div>
+            <div style="font-weight:700; font-size:1.05rem;">Tsukuba, Ibaraki, Japan</div>
+            <div class="mail-row">
+              <a href="mailto:rossita.annuri@nies.go.jp">rossita.annuri@nies.go.jp</a>
+              <button class="copy-btn" type="button" data-copy="rossita.annuri@nies.go.jp" title="Copy NIES email">Copy</button>
+            </div>
+            <div class="mail-row">
+              <a href="mailto:annurirossita@gmail.com">annurirossita@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="annurirossita@gmail.com" title="Copy Gmail address">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="idx-grid">
+          <a class="idx-link" href="https://scholar.google.com/citations?user=U6uf_cMAAAAJ&hl=ja" target="_blank" rel="noopener noreferrer">
+            <i class="ai ai-google-scholar"></i>Scholar
+          </a>
+          <a class="idx-link" href="https://www.researchgate.net/profile/Annuri-Rossita" target="_blank" rel="noopener noreferrer">
+            <i class="ai ai-researchgate-square"></i>ResearchGate
+          </a>
+          <a class="idx-link" href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-globe2"></i>NIES
+          </a>
+          <a class="idx-link" href="#contact">
+            <i class="bi bi-envelope"></i>Contact
+          </a>
+        </div>
+
+        <div class="group-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <strong>Current Position</strong>
+            <span class="kicker" style="font-size:0.7rem;">Researcher</span>
+          </div>
+          <span style="color:var(--muted);">Center for Social and Environmental Systems Research · NIES</span>
+        </div>
+
+        <div class="meta-pills">
+          <div class="meta-pill"><strong>AFOLU</strong> Mitigation</div>
+          <div class="meta-pill"><strong>AIM</strong> Modeling</div>
+          <div class="meta-pill"><strong>Peatland</strong> Ecosystems</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="reveal">
+      <div class="sec-head"><h2>Education</h2></div>
+      <div class="card">
+        <div class="timeline-item">
+          <span class="meta-tag">Doctoral Degree · Doctor of Philosophy (Ph.D.)</span>
+          <h4>Applied Climatology — Bogor Agricultural University (IPB University), Indonesia</h4>
+          <p style="color:var(--muted); margin:4px 0 0;">
+            Research focused on land-based climate change mitigation, tropical peatland management, carbon accounting,
+            cost-effectiveness of mitigation activities, spatial analysis of ecosystem services, and peatland restoration.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <span class="meta-tag">Master's Degree · Master of Science (M.Sc.)</span>
+          <h4>Bogor Agricultural University (IPB University), Indonesia</h4>
+          <p style="color:var(--muted); margin:4px 0 0;">
+            Science degree with focus on earth sciences, forestry, agriculture, and land-use environmental dynamics.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <span class="meta-tag">Bachelor's Degree · Bachelor of Science (B.Sc.)</span>
+          <h4>Bogor Agricultural University (IPB University), Indonesia</h4>
+          <p style="color:var(--muted); margin:4px 0 0;">
+            Foundation in geosciences, environmental systems, and quantitative analysis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Experience -->
+    <section id="research" class="reveal">
+      <div class="sec-head"><h2>Affiliations & Research Focus</h2></div>
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-top:0;">Appointments & Affiliations</h3>
+          <div class="timeline-item">
+            <span class="meta-tag">Present · Tsukuba, Japan</span>
+            <h4>Postdoctoral Researcher — NIES</h4>
+            <p style="color:var(--muted); margin:0;">
+              Social Systems Division / Center for Social and Environmental Systems Research, National Institute for Environmental Studies.
+              Project: <em>Assessment of AFOLU (Agriculture, Forestry, and Other Land Use) Climate Change Mitigation Policies</em>.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="meta-tag">Affiliated Researcher · Bogor, Indonesia</span>
+            <h4>CCROM-SEAP — IPB University</h4>
+            <p style="color:var(--muted); margin:0;">
+              Center for Climate Risk and Opportunity Management in Southeast Asia and Pacific.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0;">Core Research Themes</h3>
+          <div class="timeline-item">
+            <span class="meta-tag">Policy & Modeling</span>
+            <h4>AFOLU & Macroeconomic Modeling</h4>
+            <p style="color:var(--muted); margin:0;">AIM/CGE and COMAP modeling for NDC targets, mitigation cost analysis, and decarbonization pathways.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="meta-tag">Ecosystems & Carbon</span>
+            <h4>Tropical Peatlands & Forest Management</h4>
+            <p style="color:var(--muted); margin:0;">Peatland fire regimes, hydrological unit (KHG) ecosystem service valuation, and social forestry policy.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="meta-tag">Food & Sustainability</span>
+            <h4>Sustainable Food Consumption</h4>
+            <p style="color:var(--muted); margin:0;">Emission projections and alignment of Indonesia's dietary trends with the Desirable Dietary Pattern (PPH).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise / Skills -->
+    <section id="skills" class="reveal">
+      <div class="sec-head">
+        <h2>Skills & Expertise</h2>
+        <div class="skill-tabs" id="skillTabs">
+          <button class="chip active" data-group="all">All</button>
+          <button class="chip" data-group="policy">Climate & Policy</button>
+          <button class="chip" data-group="eco">Ecosystems</button>
+          <button class="chip" data-group="model">Modeling & Tools</button>
+        </div>
+      </div>
+      <div class="skill-cards" id="skillCards">
+        <article class="card" data-group="policy">
+          <span class="kicker">Climate & Policy</span>
+          <h3>Climate Change Mitigation & NDC</h3>
+          <div class="meter"><i style="--pct:95%"></i></div>
+        </article>
+        <article class="card" data-group="eco">
+          <span class="kicker">Ecosystems</span>
+          <h3>Peatland Restoration & Valuation</h3>
+          <div class="meter"><i style="--pct:94%"></i></div>
+        </article>
+        <article class="card" data-group="model">
+          <span class="kicker">Modeling & Tools</span>
+          <h3>AIM/CGE, COMAP & Minitab</h3>
+          <div class="meter"><i style="--pct:90%"></i></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="reveal">
+      <div class="sec-head">
+        <h2>Selected Publications</h2>
+        <span class="kicker">Articles, Chapters & Research Outputs</span>
+      </div>
+
+      <div class="pub-toolbar">
+        <input class="pub-search" id="pubSearch" type="search" placeholder="Search title, journal, year, or co-author...">
+        <button class="chip active" data-pub-filter="all">All (8)</button>
+        <button class="chip" data-pub-filter="first">First Author</button>
+        <button class="chip" data-pub-filter="recent">2025–2026</button>
+        <button class="btn" id="pubResetBtn" type="button" style="display:none;">Reset</button>
+      </div>
+      <div class="pub-status" id="pubStatus">Showing 8 of 8 selected publications</div>
+
+      <div id="pubList">
+        <article class="pub-item" data-author="first" data-year="2026" data-doi="" data-text="2026 rossita food consumption trends indonesia desirable dietary pattern pph jurnal gizi dan pangan masui tsuchiya sekiyama">
+          <div class="pub-code">P01</div>
+          <div>
+            <strong>Assessing Food Consumption Trends in Indonesia: Patterns and Challenges for Adoption of the Desirable Dietary Pattern.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Rossita, A.</strong>, Masui, T., Tsuchiya, K., and Sekiyama, M. (2026) ·
+              <em>Jurnal Gizi dan Pangan</em>, 21(2), 79–88
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2026</span>
+            <div class="cite-btns">
+              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2025" data-doi="10.1186/s13021-025-00344-x" data-text="2025 rossita boer cost analysis lucf mitigation ndc target indonesia carbon balance and management">
+          <div class="pub-code">P02</div>
+          <div>
+            <strong>Cost analysis for the implementation of LUCF mitigation toward NDC target in Indonesia.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Rossita, A.</strong>, and Boer, R. (2025) ·
+              <a href="https://doi.org/10.1186/s13021-025-00344-x" target="_blank" rel="noopener noreferrer" style="color:var(--accent);"><em>Carbon Balance and Management</em></a>, 20:56
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2025</span>
+            <div class="cite-btns">
+              <button class="copy-btn" type="button" data-copy-doi>Copy DOI</button>
+              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2024" data-doi="" data-text="2024 rossita nurrochmat boer kautsyar private sector multipurpose forest management riau jurnal manajemen hutan tropika">
+          <div class="pub-code">P03</div>
+          <div>
+            <strong>Unlocking the Private Sector Role in Supporting the Sustainable Multipurpose Forest Management in Riau, Indonesia.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Rossita, A.</strong>, Nurrochmat, D. R., Boer, R., and Kautsyar, M. I. ·
+              <em>Jurnal Manajemen Hutan Tropika (Journal of Tropical Forest Management)</em>
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">Journal</span>
+            <div class="cite-btns">
+              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="co" data-year="2024" data-doi="" data-text="2024 afolu sector national decarbonization brazil india indonesia climate policy">
+          <div class="pub-code">P04</div>
+          <div>
+            <strong>The AFOLU sector's role in national decarbonization: a comparative analysis of low-GHG development pathways in Brazil, India and Indonesia.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              Collaborators including <strong>Rossita, A.</strong> ·
+              <em>Climate Policy</em>
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">Journal</span>
+            <div class="cite-btns">
+              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2023" data-doi="" data-text="2023 rossita boer hein forest and land fires peatland ecosystem jambi">
+          <div class="pub-code">P05</div>
+          <div>
+            <strong>Forest and Land Fires: A Perspectives on Peatland Ecosystem Protection Management in Jambi Province.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Rossita, A.</strong>, Boer, R., and Hein, L. ·
+              <em>ResearchGate Archive</em>
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">Article</span>
+            <div class="cite-btns">
+              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2021" data-doi="" data-text="2021 rossita nurrochmat boer hein riqqi monetary value ecosystem services gaung batang tuaka peat hydrological unit khg riau">
+          <div class="pub-code">P06</div>
+          <div>
+            <strong>Assessing the monetary value of ecosystem services provided by Gaung – Batang Tuaka Peat Hydrological Unit (KHG), Riau Province.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Rossita, A.</strong>, Nurrochmat, D. R., Boer, R., Hein, L., and Riqqi, A. (2021) ·
+              <em>PubMed Central (PMC8555274)</em>
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2021</span>
+            <div class="cite-btns">
+              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2020" data-doi="" data-text="2020 rossita peatland fire regime riau peat hydrological unit indonesia">
+          <div class="pub-code">P07</div>
+          <div>
+            <strong>Peatland fire regime across Riau peat hydrological unit, Indonesia.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Rossita, A.</strong> et al. ·
+              <em>Journal Article</em>
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">Article</span>
+            <div class="cite-btns">
+              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2019" data-doi="" data-text="2019 rossita witono darusman risdiyanto historical peat burnt area gaung batang tuaka khg">
+          <div class="pub-code">P08</div>
+          <div>
+            <strong>Comparative Study of Methods to Estimate Historical Peat Burnt Area in Gaung – Batang Tuaka River of Peat Hydrological Unit (KHG).</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Rossita, A.</strong>, Witono, A., Darusman, T., and Risdiyanto, I. (2019) ·
+              <em>Journal Article</em>
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2019</span>
+            <div class="cite-btns">
+              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Talks & Lectures -->
+    <section id="talks" class="reveal">
+      <div class="sec-head"><h2>Lectures & Presentations</h2></div>
+      <div class="card">
+        <div class="timeline-item">
+          <span class="meta-tag">2026 · Presentation</span>
+          <h4>Emission Projections using the Asia-Pacific Integrated Model (AIM): A Case Study on Indonesia's Sustainable Food Consumption</h4>
+          <p style="color:var(--muted); margin:0;">
+            Summer Course Program 2026: <em>"Climate Resilience Academy: Understanding Risk and Vulnerability"</em>.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <span class="meta-tag">2026 · Research Lecture</span>
+          <h4>AIM/CGE Application to Analyze Sustainable Food Consumption and Social Forestry Policy in Indonesia</h4>
+          <p style="color:var(--muted); margin:0;">
+            <em>Knowledge Sharing on the Asia-Pacific Integrated Model (AIM) for Supporting Decarbonization Policy in Indonesia</em>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal">
+      <div class="sec-head"><h2>Contact</h2></div>
+      <div class="card" style="display:flex; flex-wrap:wrap; gap:20px; justify-content:space-between; align-items:center;">
+        <div>
+          <div><strong>Institution:</strong> National Institute for Environmental Studies (NIES), Tsukuba, Ibaraki, Japan</div>
+          <div><strong>Email:</strong> <a href="mailto:rossita.annuri@nies.go.jp">rossita.annuri@nies.go.jp</a> · <a href="mailto:annurirossita@gmail.com">annurirossita@gmail.com</a></div>
+          <div><strong>Profiles:</strong> <a href="https://scholar.google.com/citations?user=U6uf_cMAAAAJ&hl=ja" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="https://www.researchgate.net/profile/Annuri-Rossita" target="_blank" rel="noopener noreferrer">ResearchGate</a> · <a href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer">NIES Directory</a></div>
+        </div>
+        <a class="btn btn-primary" href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Open NIES Profile</a>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="cmd" id="cmdDialog">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <strong>Quick Navigation</strong>
+      <button class="btn" id="cmdClose" type="button">Esc</button>
+    </div>
+    <input class="cmd-input" id="cmdInput" type="search" placeholder="Filter section...">
+    <div class="cmd-list" id="cmdList">
+      <a href="#education">Education (IPB University)</a>
+      <a href="#research">Affiliations & Research Focus (NIES)</a>
+      <a href="#skills">Skills & Expertise</a>
+      <a href="#publications">Selected Publications (P01–P08)</a>
+      <a href="#talks">Lectures & Presentations (2026)</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </dialog>
+
+  <dialog class="cmd" id="citeDialog">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+      <strong id="citeTitle">Citation</strong>
+      <div style="display:flex; gap:6px;">
+        <button class="btn" id="citeCopyBtn" type="button"><i class="bi bi-clipboard"></i> Copy</button>
+        <button class="btn" id="citeClose" type="button">Close</button>
+      </div>
+    </div>
+    <div style="display:flex; gap:6px; margin-top:10px;" id="citeTabs">
+      <button class="chip active" type="button" data-cite-fmt="bibtex">BibTeX</button>
+      <button class="chip" type="button" data-cite-fmt="apa">APA</button>
+      <button class="chip" type="button" data-cite-fmt="ieee">IEEE</button>
+    </div>
+    <textarea class="cite-preview" id="citeBox" readonly></textarea>
+  </dialog>
+
+  <dialog class="photo-modal" id="photoDialog">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+      <strong>Annuri Rossita, Ph.D.</strong>
+      <button class="btn" id="photoClose" type="button">Close</button>
+    </div>
+    <img src="assets/img/profile.jpg" alt="Annuri Rossita" draggable="false">
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer>
+    <span>© Annuri Rossita · National Institute for Environmental Studies (NIES)</span>
+    <span>Press <kbd>Ctrl+K</kbd> for quick jump</span>
+  </footer>
+
+  <script>
+    (() => {
+      document.addEventListener("contextmenu", (e) => {
+        if (e.target && e.target.closest && e.target.closest("img")) e.preventDefault();
+      });
+      document.addEventListener("dragstart", (e) => {
+        if (e.target && e.target.closest && e.target.closest("img")) e.preventDefault();
+      });
+      document.querySelectorAll("img").forEach((img) => img.setAttribute("draggable", "false"));
+
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+      const showToast = (msg) => {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1800);
+      };
+
+      const copyText = async (text) => {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (_) {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          const ok = document.execCommand("copy");
+          ta.remove();
+          return ok;
+        }
+      };
+
+      const THEME_KEY = "cv_theme_forest";
+      const themeBtn = document.getElementById("themeBtn");
+      const applyTheme = (theme) => {
+        document.documentElement.dataset.theme = theme;
+        themeBtn.innerHTML = theme === "dark" ? '<i class="bi bi-sun"></i>' : '<i class="bi bi-moon-stars"></i>';
+        try { localStorage.setItem(THEME_KEY, theme); } catch (_) {}
+      };
+      const savedTheme = (() => {
+        try { return localStorage.getItem(THEME_KEY); } catch (_) { return null; }
+      })();
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      applyTheme(savedTheme || (prefersDark ? "dark" : "light"));
+      themeBtn.addEventListener("click", () => {
+        applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+      });
+
+      const makeInitialsDataUrl = (initials = "AR") => {
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"><rect width="100%" height="100%" fill="#1b5e3c"/><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#f4faf5" font-family="sans-serif" font-size="56" font-weight="700">${initials}</text></svg>`;
+        return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      };
+      document.querySelectorAll("img").forEach((img) => {
+        img.addEventListener("error", () => {
+          if (img.dataset.fallbackApplied) return;
+          img.dataset.fallbackApplied = "1";
+          img.src = makeInitialsDataUrl("AR");
+        });
+      });
+
+      const terms = ["AFOLU Mitigation", "Tropical Peatlands", "AIM/CGE Modeling", "Ecosystem Services", "Sustainable Food Systems"];
+      const target = document.getElementById("typedTarget");
+      const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reducedMotion) {
+        target.textContent = terms[0];
+      } else {
+        let ti = 0, ci = 0, deleting = false;
+        const tick = () => {
+          const word = terms[ti];
+          target.textContent = deleting ? word.slice(0, --ci) : word.slice(0, ++ci);
+          let delay = deleting ? 55 : 95;
+          if (!deleting && ci === word.length) { deleting = true; delay = 1400; }
+          else if (deleting && ci === 0) { deleting = false; ti = (ti + 1) % terms.length; delay = 300; }
+          setTimeout(tick, delay);
+        };
+        tick();
+      }
+
+      const animateCount = (el) => {
+        if (el.dataset.counted) return;
+        el.dataset.counted = "1";
+        const end = parseFloat(el.dataset.count || el.textContent);
+        const decimals = parseInt(el.dataset.decimals || "0", 10);
+        if (Number.isNaN(end) || reducedMotion) return;
+        const startTime = performance.now();
+        const duration = 700;
+        const step = (now) => {
+          const p = Math.min(1, (now - startTime) / duration);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = (end * eased).toFixed(decimals);
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      };
+
+      const rail = document.getElementById("progressRail");
+      window.addEventListener("scroll", () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        rail.style.width = `${max > 0 ? (window.scrollY / max) * 100 : 0}%`;
+      }, { passive: true });
+
+      const navLinks = [...document.querySelectorAll(".dock-nav a")];
+      const sections = navLinks.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add("in");
+            e.target.querySelectorAll("[data-count]").forEach(animateCount);
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      const setActiveNav = () => {
+        const y = window.scrollY + 140;
+        let currentId = "";
+        for (const sec of sections) {
+          if (sec.offsetTop <= y) currentId = sec.id;
+        }
+        navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === `#${currentId}`));
+      };
+      window.addEventListener("scroll", setActiveNav, { passive: true });
+      setActiveNav();
+
+      document.querySelectorAll("[data-copy]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const text = btn.dataset.copy;
+          const ok = await copyText(text);
+          if (ok) {
+            const prev = btn.textContent;
+            btn.textContent = "Copied";
+            showToast(`Copied: ${text}`);
+            setTimeout(() => { btn.textContent = prev; }, 1200);
+          }
+        });
+      });
+
+      document.querySelectorAll("[data-copy-doi]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const item = btn.closest(".pub-item");
+          const doi = item?.dataset.doi;
+          if (!doi) return;
+          const ok = await copyText(`https://doi.org/${doi}`);
+          if (ok) {
+            const prev = btn.textContent;
+            btn.textContent = "Copied";
+            showToast(`DOI copied: ${doi}`);
+            setTimeout(() => { btn.textContent = prev; }, 1200);
+          }
+        });
+      });
+
+      const citeDialog = document.getElementById("citeDialog");
+      const citeBox = document.getElementById("citeBox");
+      const citeTitle = document.getElementById("citeTitle");
+      const citeCopyBtn = document.getElementById("citeCopyBtn");
+      let activePubItem = null;
+      let activeCiteFmt = "bibtex";
+
+      const parsePub = (item) => {
+        const code = item.querySelector(".pub-code")?.textContent.trim() || "REF";
+        const title = item.querySelector("strong")?.textContent.trim() || "";
+        const year = item.dataset.year || "";
+        const doi = item.dataset.doi || "";
+        const journal = item.querySelector("em")?.textContent.trim() || "";
+        const infoDiv = item.querySelectorAll("div")[1];
+        const rawText = infoDiv ? infoDiv.textContent : "";
+        const authorsPart = rawText.split("(")[0].replace(/\s+/g, " ").trim().replace(/,\s*$/, "");
+        return { code, title, year, doi, journal, authors: authorsPart };
+      };
+
+      const formatCitation = (pub, fmt) => {
+        const key = `rossita_${pub.code.toLowerCase()}_${pub.year || "nd"}`;
+        if (fmt === "bibtex") {
+          return [
+            `@article{${key},`,
+            `  author  = {${pub.authors}},`,
+            `  title   = {${pub.title}},`,
+            `  journal = {${pub.journal}},`,
+            `  year    = {${pub.year}},`,
+            pub.doi ? `  doi     = {${pub.doi}}` : "",
+            `}`
+          ].filter(Boolean).join("\n");
+        }
+        if (fmt === "ieee") {
+          return `${pub.authors}, "${pub.title}," ${pub.journal}, ${pub.year}${pub.doi ? `, doi: ${pub.doi}` : ""}.`;
+        }
+        return `${pub.authors} (${pub.year}). ${pub.title} ${pub.journal}.${pub.doi ? ` https://doi.org/${pub.doi}` : ""}`;
+      };
+
+      const renderCiteModal = () => {
+        if (!activePubItem) return;
+        const pub = parsePub(activePubItem);
+        citeTitle.textContent = `${pub.code} · ${activeCiteFmt.toUpperCase()}`;
+        citeBox.value = formatCitation(pub, activeCiteFmt);
+        document.querySelectorAll("[data-cite-fmt]").forEach((b) => {
+          b.classList.toggle("active", b.dataset.citeFmt === activeCiteFmt);
+        });
+      };
+
+      document.querySelectorAll("[data-cite-open]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const item = btn.closest(".pub-item");
+          if (!item) return;
+          activePubItem = item;
+          activeCiteFmt = btn.dataset.citeOpen || "bibtex";
+          const text = formatCitation(parsePub(item), activeCiteFmt);
+          await copyText(text);
+          showToast(`${activeCiteFmt.toUpperCase()} copied`);
+          renderCiteModal();
+          if (typeof citeDialog.showModal === "function") citeDialog.showModal();
+        });
+      });
+
+      document.getElementById("citeTabs")?.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-cite-fmt]");
+        if (!btn) return;
+        activeCiteFmt = btn.dataset.citeFmt;
+        renderCiteModal();
+      });
+
+      citeCopyBtn?.addEventListener("click", async () => {
+        const ok = await copyText(citeBox.value);
+        if (ok) showToast(`${activeCiteFmt.toUpperCase()} copied`);
+      });
+      document.getElementById("citeClose")?.addEventListener("click", () => citeDialog.close());
+      citeDialog?.addEventListener("click", (e) => { if (e.target === citeDialog) citeDialog.close(); });
+
+      document.getElementById("skillTabs").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-group]");
+        if (!btn) return;
+        document.querySelectorAll("#skillTabs .chip").forEach((c) => c.classList.toggle("active", c === btn));
+        const g = btn.dataset.group;
+        document.querySelectorAll("#skillCards article").forEach((card) => {
+          card.style.display = (g === "all" || card.dataset.group === g) ? "" : "none";
+        });
+      });
+
+      const pubSearch = document.getElementById("pubSearch");
+      const pubResetBtn = document.getElementById("pubResetBtn");
+      const pubStatus = document.getElementById("pubStatus");
+      const pubItems = [...document.querySelectorAll("#pubList .pub-item")];
+      let pubFilter = "all";
+
+      const applyPubFilter = () => {
+        const q = pubSearch.value.trim().toLowerCase();
+        let shown = 0;
+        pubItems.forEach((item) => {
+          const year = Number(item.dataset.year || 0);
+          const filterOk =
+            pubFilter === "all" ||
+            (pubFilter === "first" && item.dataset.author === "first") ||
+            (pubFilter === "recent" && year >= 2025);
+          const textOk = !q || item.dataset.text.includes(q) || item.textContent.toLowerCase().includes(q);
+          const visible = filterOk && textOk;
+          item.style.display = visible ? "" : "none";
+          if (visible) shown++;
+        });
+        pubStatus.textContent = `Showing ${shown} of ${pubItems.length} selected publications`;
+        pubResetBtn.style.display = (q || pubFilter !== "all") ? "" : "none";
+      };
+
+      pubSearch.addEventListener("input", applyPubFilter);
+      pubResetBtn.addEventListener("click", () => {
+        pubSearch.value = "";
+        pubFilter = "all";
+        document.querySelectorAll("[data-pub-filter]").forEach((b) => b.classList.toggle("active", b.dataset.pubFilter === "all"));
+        applyPubFilter();
+      });
+      document.querySelectorAll("[data-pub-filter]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("[data-pub-filter]").forEach((b) => b.classList.toggle("active", b === btn));
+          pubFilter = btn.dataset.pubFilter;
+          applyPubFilter();
+        });
+      });
+
+      const cmd = document.getElementById("cmdDialog");
+      const cmdInput = document.getElementById("cmdInput");
+      const cmdLinks = [...document.querySelectorAll("#cmdList a")];
+      let cmdIndex = 0;
+
+      const visibleCmdLinks = () => cmdLinks.filter((a) => a.style.display !== "none");
+      const syncCmdSelection = (idx) => {
+        const list = visibleCmdLinks();
+        if (!list.length) return;
+        cmdIndex = ((idx % list.length) + list.length) % list.length;
+        cmdLinks.forEach((a) => a.setAttribute("aria-selected", "false"));
+        list[cmdIndex].setAttribute("aria-selected", "true");
+      };
+
+      const openCmd = () => {
+        if (typeof cmd.showModal !== "function") return;
+        cmdInput.value = "";
+        cmdLinks.forEach((a) => { a.style.display = ""; });
+        cmd.showModal();
+        cmdInput.focus();
+        syncCmdSelection(0);
+      };
+
+      document.getElementById("cmdBtn").addEventListener("click", openCmd);
+      document.getElementById("cmdClose").addEventListener("click", () => cmd.close());
+      cmd.addEventListener("click", (e) => { if (e.target === cmd) cmd.close(); });
+      cmdLinks.forEach((a) => a.addEventListener("click", () => cmd.close()));
+
+      cmdInput.addEventListener("input", () => {
+        const q = cmdInput.value.trim().toLowerCase();
+        cmdLinks.forEach((a) => {
+          a.style.display = (!q || a.textContent.toLowerCase().includes(q)) ? "" : "none";
+        });
+        syncCmdSelection(0);
+      });
+
+      cmdInput.addEventListener("keydown", (e) => {
+        const list = visibleCmdLinks();
+        if (!list.length) return;
+        if (e.key === "ArrowDown") { e.preventDefault(); syncCmdSelection(cmdIndex + 1); }
+        else if (e.key === "ArrowUp") { e.preventDefault(); syncCmdSelection(cmdIndex - 1); }
+        else if (e.key === "Enter") { e.preventDefault(); list[cmdIndex].click(); }
+      });
+
+      window.addEventListener("keydown", (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+          e.preventDefault();
+          cmd.open ? cmd.close() : openCmd();
+        }
+      });
+
+      const photoDialog = document.getElementById("photoDialog");
+      document.getElementById("profilePhoto").addEventListener("click", () => {
+        if (typeof photoDialog.showModal === "function") photoDialog.showModal();
+      });
+      document.getElementById("photoClose").addEventListener("click", () => photoDialog.close());
+      photoDialog.addEventListener("click", (e) => { if (e.target === photoDialog) photoDialog.close(); });
+    })();
+  </script>
+</body>
+</html>
