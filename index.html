@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Annuri Rossita, Ph.D. — Climate & Land-Use Researcher (NIES)</title>
-  <meta name="description" content="Curriculum Vitae and research portfolio of Annuri Rossita, Postdoctoral Researcher at National Institute for Environmental Studies (NIES), Tsukuba, Japan.">
+  <meta name="description" content="Curriculum Vitae and research portfolio of Annuri Rossita, Postdoctoral Researcher at National Institute for Environmental Studies (NIES), Japan.">
   <meta property="og:title" content="Annuri Rossita — NIES Researcher CV">
-  <meta property="og:description" content="Land-based climate change mitigation, AFOLU, tropical peatland management, AIM/CGE modeling, and sustainable food systems.">
+  <meta property="og:description" content="AFOLU climate change mitigation, co-benefit analysis, carbon accounting, tropical peatland restoration, AIM/CGE modeling, and sustainable food systems.">
   <meta property="og:type" content="website">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,14 +51,13 @@
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
 
-body {
+    body {
       margin: 0;
       font-family: "Plus Jakarta Sans", system-ui, sans-serif;
       background-color: var(--bg);
       background-image:
         radial-gradient(circle at 10% 8%, color-mix(in srgb, var(--accent) 12%, transparent) 0%, transparent 45%),
         radial-gradient(circle at 90% 14%, color-mix(in srgb, var(--accent-2) 14%, transparent) 0%, transparent 42%),
-        /* Motif latar belakang padi lebih jelas */
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150' fill='none'%3E%3Cg stroke='%231b5e3c' stroke-opacity='0.16' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M32 136 C36 96, 48 64, 68 28'/%3E%3Cpath d='M42 94 C28 84, 22 72, 22 60'/%3E%3Cpath d='M48 74 C64 66, 72 54, 74 42'/%3E%3Cpath d='M118 132 C112 94, 102 62, 86 30'/%3E%3Cpath d='M108 90 C122 80, 128 68, 128 56'/%3E%3Cpath d='M102 70 C86 62, 78 50, 76 38'/%3E%3C/g%3E%3Cg fill='%23c9973b' fill-opacity='0.22'%3E%3Cellipse cx='56' cy='46' rx='4.2' ry='8.5' transform='rotate(-28 56 46)'/%3E%3Cellipse cx='66' cy='38' rx='4' ry='8' transform='rotate(18 66 38)'/%3E%3Cellipse cx='64' cy='58' rx='4' ry='8' transform='rotate(28 64 58)'/%3E%3Cellipse cx='96' cy='48' rx='4.2' ry='8.5' transform='rotate(28 96 48)'/%3E%3Cellipse cx='86' cy='40' rx='4' ry='8' transform='rotate(-18 86 40)'/%3E%3Cellipse cx='88' cy='60' rx='4' ry='8' transform='rotate(-28 88 60)'/%3E%3C/g%3E%3C/svg%3E");
       background-size: auto, auto, 150px 150px;
       color: var(--ink);
@@ -73,7 +72,6 @@ body {
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150' fill='none'%3E%3Cg stroke='%2352b788' stroke-opacity='0.18' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M32 136 C36 96, 48 64, 68 28'/%3E%3Cpath d='M42 94 C28 84, 22 72, 22 60'/%3E%3Cpath d='M48 74 C64 66, 72 54, 74 42'/%3E%3Cpath d='M118 132 C112 94, 102 62, 86 30'/%3E%3Cpath d='M108 90 C122 80, 128 68, 128 56'/%3E%3Cpath d='M102 70 C86 62, 78 50, 76 38'/%3E%3C/g%3E%3Cg fill='%23e0b863' fill-opacity='0.24'%3E%3Cellipse cx='56' cy='46' rx='4.2' ry='8.5' transform='rotate(-28 56 46)'/%3E%3Cellipse cx='66' cy='38' rx='4' ry='8' transform='rotate(18 66 38)'/%3E%3Cellipse cx='64' cy='58' rx='4' ry='8' transform='rotate(28 64 58)'/%3E%3Cellipse cx='96' cy='48' rx='4.2' ry='8.5' transform='rotate(28 96 48)'/%3E%3Cellipse cx='86' cy='40' rx='4' ry='8' transform='rotate(-18 86 40)'/%3E%3Cellipse cx='88' cy='60' rx='4' ry='8' transform='rotate(-28 88 60)'/%3E%3C/g%3E%3C/svg%3E");
     }
 
-    /* Casual drag & selection deterrence for images only */
     img, .photo-frame, .dock-avatar, dialog.photo-modal img {
       -webkit-user-drag: none;
       user-select: none;
@@ -90,7 +88,6 @@ body {
       overflow: hidden;
     }
 
-    /* Siluet bukit / pematang sawah di bagian paling bawah */
     .paddy-hills {
       position: absolute;
       left: 0;
@@ -133,7 +130,6 @@ body {
     [data-theme="dark"] .flora .grain { fill: #d9a036; stroke: #6e4e12; }
     [data-theme="dark"] .flora .grain-soft { fill: #f0cb6f; stroke: #7d5918; }
 
-    /* Animasi Petani di sisi kiri & kanan */
     .farmer-wrap {
       position: absolute;
       bottom: 8px;
@@ -146,27 +142,21 @@ body {
 
     .farmer-left {
       left: clamp(78px, 8vw, 138px);
-      animation:
-        farmerPop 850ms cubic-bezier(0.22, 1, 0.36, 1) 550ms forwards;
+      animation: farmerPop 850ms cubic-bezier(0.22, 1, 0.36, 1) 550ms forwards;
     }
 
     .farmer-right {
       right: clamp(78px, 8vw, 138px);
       transform: scaleX(-1);
-      animation:
-        farmerPopRight 850ms cubic-bezier(0.22, 1, 0.36, 1) 700ms forwards;
+      animation: farmerPopRight 850ms cubic-bezier(0.22, 1, 0.36, 1) 700ms forwards;
     }
 
-    /* Gerakan membungkuk / merawat padi */
     .farmer-body {
       transform-origin: 60px 108px;
       animation: farmerTend 3.6s ease-in-out infinite;
     }
-    .farmer-right .farmer-body {
-      animation-delay: 1.4s;
-    }
+    .farmer-right .farmer-body { animation-delay: 1.4s; }
 
-    /* Gerakan tangan / sabit atau rumpun padi yang dipegang */
     .farmer-arm {
       transform-origin: 66px 72px;
       animation: farmerArmMove 1.8s ease-in-out infinite;
@@ -183,37 +173,30 @@ body {
       from { opacity: 0; transform: translate(-24px, 70px) scale(0.8) rotate(-6deg); }
       to   { opacity: 0.96; transform: translate(0, 0) scale(1) rotate(0deg); }
     }
-
     @keyframes floraPopRight {
       from { opacity: 0; transform: translate(24px, 70px) scaleX(-0.8) scaleY(0.8) rotate(-6deg); }
       to   { opacity: 0.96; transform: translate(0, 0) scaleX(-1) scaleY(1) rotate(0deg); }
     }
-
     @keyframes floraSwayLeft {
       0%, 100% { transform: rotate(0deg); }
       50%      { transform: rotate(2.8deg); }
     }
-
     @keyframes floraSwayRight {
       0%, 100% { transform: scaleX(-1) rotate(0deg); }
       50%      { transform: scaleX(-1) rotate(2.8deg); }
     }
-
     @keyframes farmerPop {
       from { opacity: 0; transform: translateY(36px) scale(0.85); }
       to   { opacity: 1; transform: translateY(0) scale(1); }
     }
-
     @keyframes farmerPopRight {
       from { opacity: 0; transform: translateY(36px) scaleX(-0.85) scaleY(0.85); }
       to   { opacity: 1; transform: translateY(0) scaleX(-1) scaleY(1); }
     }
-
     @keyframes farmerTend {
       0%, 100% { transform: rotate(0deg); }
       50%      { transform: rotate(10deg); }
     }
-
     @keyframes farmerArmMove {
       0%, 100% { transform: rotate(-6deg); }
       50%      { transform: rotate(16deg); }
@@ -317,8 +300,8 @@ body {
       border: 2px solid color-mix(in srgb, var(--accent) 35%, transparent); cursor: zoom-in; flex-shrink: 0; background: var(--surface-2);
     }
     .mail-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 0.83rem; margin-top: 2px; }
-    .mail-row a, #contact a { color: var(--accent); text-decoration: none; }
-    .mail-row a:hover, #contact a:hover { text-decoration: underline; }
+    .mail-row a, #contact a:not(.btn) { color: var(--accent); text-decoration: none; }
+    .mail-row a:hover, #contact a:not(.btn):hover { text-decoration: underline; }
     .copy-btn {
       border: 1px solid var(--line); background: var(--surface-2); color: var(--muted);
       border-radius: 6px; padding: 1px 7px; font-size: 0.72rem; cursor: pointer;
@@ -369,7 +352,7 @@ body {
     .chip.active { background: var(--accent); color: #f4faf5; border-color: transparent; }
     [data-theme="dark"] .chip.active { color: #05140c; }
 
-    .skill-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .skill-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
     .meter { height: 7px; border-radius: 999px; background: var(--surface-2); overflow: hidden; margin-top: 10px; }
     .meter > i { display: block; height: 100%; width: var(--pct, 85%); background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: inherit; }
 
@@ -415,11 +398,6 @@ body {
 
     .stack-list { display: grid; gap: 12px; }
     .stack-row { padding: 16px 20px; border-radius: 16px; border-left: 3px solid color-mix(in srgb, var(--accent) 45%, transparent); }
-    .proto-pill {
-      display: inline-flex; align-items: center; gap: 6px; margin-top: 10px;
-      padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent);
-      font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; font-weight: 600;
-    }
 
     .reveal { opacity: 0; transform: translateY(18px); transition: opacity 600ms var(--ease), transform 600ms var(--ease); }
     .reveal.in { opacity: 1; transform: none; }
@@ -473,25 +451,20 @@ body {
 </head>
 
 <body>
-<!-- Rice Field, Prominent Paddy & Farmer Animation Layer -->
+  <!-- Rice Field, Prominent Paddy & Farmer Animation Layer -->
   <div class="flora-layer" aria-hidden="true">
-    <!-- Siluet Pematang Sawah -->
     <svg class="paddy-hills" viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M0 78 C240 28, 480 108, 760 60 C1020 18, 1240 84, 1440 48 L1440 120 L0 120 Z" fill="currentColor"/>
       <path d="M0 98 C300 62, 620 116, 980 76 C1200 52, 1340 94, 1440 78 L1440 120 L0 120 Z" fill="currentColor" opacity="0.65"/>
     </svg>
 
-    <!-- Rumpun Padi Kiri (Lebih Besar & Jelas) -->
     <svg class="flora flora-left" viewBox="0 0 280 380" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- Batang & Daun -->
       <path d="M58 380 C66 270, 82 162, 152 54" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
       <path d="M44 380 C38 292, 26 210, 6 142" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" opacity="0.9"/>
       <path d="M70 380 C94 292, 136 216, 218 158" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" opacity="0.88"/>
       <path d="M54 276 C24 252, 10 218, 12 184 C30 210, 46 238, 54 276 Z" fill="currentColor" opacity="0.72"/>
       <path d="M72 260 C110 242, 146 232, 178 240 C144 256, 106 266, 72 260 Z" fill="currentColor" opacity="0.62"/>
       <path d="M66 380 C90 290, 138 206, 232 118" stroke="currentColor" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
-
-      <!-- Bulir Padi Utama (Keemasan Jelas) -->
       <g>
         <ellipse cx="108" cy="136" rx="7.5" ry="15" transform="rotate(-38 108 136)" class="grain"/>
         <ellipse cx="128" cy="142" rx="7.5" ry="15" transform="rotate(24 128 142)" class="grain-soft"/>
@@ -503,8 +476,6 @@ body {
         <ellipse cx="160" cy="72" rx="6.8" ry="13.5" transform="rotate(36 160 72)" class="grain"/>
         <ellipse cx="158" cy="48" rx="6.5" ry="13" transform="rotate(10 158 48)" class="grain"/>
       </g>
-
-      <!-- Bulir Padi Cabang Kedua -->
       <g>
         <ellipse cx="174" cy="172" rx="6.5" ry="13" transform="rotate(-18 174 172)" class="grain-soft"/>
         <ellipse cx="190" cy="178" rx="6.5" ry="13" transform="rotate(42 190 178)" class="grain"/>
@@ -516,30 +487,21 @@ body {
       </g>
     </svg>
 
-    <!-- Petani Bercaping Kiri -->
     <svg class="farmer-wrap farmer-left" viewBox="0 0 130 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- Kaki -->
       <path d="M52 108 L46 144" stroke="currentColor" stroke-width="11" stroke-linecap="round" class="farmer-pants"/>
       <path d="M68 108 L76 144" stroke="currentColor" stroke-width="11" stroke-linecap="round" class="farmer-pants"/>
-      <!-- Tubuh bergerak membungkuk merawat padi -->
       <g class="farmer-body">
-        <!-- Badan / Baju -->
         <rect x="44" y="66" width="32" height="44" rx="14" class="farmer-shirt"/>
-        <!-- Kepala -->
         <circle cx="62" cy="54" r="12" class="farmer-skin"/>
-        <!-- Caping (Topi Petani) -->
         <path d="M26 52 L62 28 L98 52 Z" class="farmer-hat"/>
         <ellipse cx="62" cy="52" rx="36" ry="5" fill="#b88632" opacity="0.5"/>
-        <!-- Tangan & Arit/Bulir Padi -->
         <g class="farmer-arm">
           <path d="M66 74 L94 94" stroke="#c68652" stroke-width="8" stroke-linecap="round"/>
-          <!-- Sabit kecil -->
           <path d="M94 94 C104 88, 112 96, 108 108" stroke="#cbd5e1" stroke-width="3.5" stroke-linecap="round" fill="none"/>
         </g>
       </g>
     </svg>
 
-    <!-- Rumpun Padi Kanan (Mirror) -->
     <svg class="flora flora-right" viewBox="0 0 280 380" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M58 380 C66 270, 82 162, 152 54" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
       <path d="M44 380 C38 292, 26 210, 6 142" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" opacity="0.9"/>
@@ -569,7 +531,6 @@ body {
       </g>
     </svg>
 
-    <!-- Petani Bercaping Kanan (Mirror) -->
     <svg class="farmer-wrap farmer-right" viewBox="0 0 130 150" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M52 108 L46 144" stroke="currentColor" stroke-width="11" stroke-linecap="round" class="farmer-pants"/>
       <path d="M68 108 L76 144" stroke="currentColor" stroke-width="11" stroke-linecap="round" class="farmer-pants"/>
@@ -596,16 +557,18 @@ body {
 
     <nav class="dock-nav" aria-label="Primary">
       <a href="#education">Education</a>
-      <a href="#research">Research</a>
-      <a href="#skills">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
-      <a href="#talks">Talks & Lectures</a>
+      <a href="#talks">Events & Lectures</a>
+      <a href="#awards">Awards</a>
       <a href="#contact">Contact</a>
     </nav>
 
     <div class="dock-actions">
       <button class="btn" id="cmdBtn" type="button" title="Command jump (Ctrl+K)"><i class="bi bi-command"></i></button>
       <button class="btn" id="themeBtn" type="button" aria-label="Toggle theme"><i class="bi bi-moon-stars"></i></button>
+      <a class="btn" href="assets/cv.pdf" download><i class="bi bi-file-earmark-pdf"></i><span>CV</span></a>
       <a class="btn btn-primary" href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-globe2"></i><span>NIES Profile</span></a>
     </div>
   </header>
@@ -614,26 +577,26 @@ body {
     <!-- Hero -->
     <section id="hero" class="hero">
       <div class="card hero-main reveal">
-        <span class="kicker">NIES · Social Systems Division · Tsukuba, Japan</span>
+        <span class="kicker">NIES Japan · AFOLU Climate Change Mitigation</span>
         <h1>Annuri Rossita, Ph.D.</h1>
         <div class="rotator">Focus: <span id="typedTarget"></span><span class="cursor">|</span></div>
         <p style="color:var(--muted); margin:0;">
-          Postdoctoral Researcher at the National Institute for Environmental Studies (NIES), Japan, and affiliated with
-          CCROM-SEAP, IPB University, Indonesia. Specializing in land-based climate change mitigation, AFOLU policy assessment,
-          tropical peatland ecosystem management, carbon accounting, ecosystem services valuation, and macroeconomic modeling
-          using the Asia-Pacific Integrated Model (AIM/CGE).
+          A young scientist specializing in Agriculture, Forestry, and Other Land Use (AFOLU) climate change mitigation,
+          with expertise in policy impact assessment and co-benefit analysis related to food security, GHG emissions reduction,
+          health, and nutrition. Researching carbon accounting, cost-effectiveness and socioeconomic impacts of mitigation activities,
+          spatial analysis of ecosystem services, and peatland ecosystem restoration.
         </p>
 
         <div class="metrics">
-          <div class="metric"><strong data-count="11">11</strong><span>Publications</span></div>
-          <div class="metric"><strong data-count="3">3</strong><span>Degrees (IPB)</span></div>
-          <div class="metric"><strong data-count="2">2</strong><span>Recent 2026 Talks</span></div>
-          <div class="metric"><strong data-count="2026">2026</strong><span>Latest Papers</span></div>
+          <div class="metric"><strong data-count="4.0" data-decimals="1">4.0</strong><span>Ph.D. GPA (IPB)</span></div>
+          <div class="metric"><strong data-count="12">12</strong><span>Publications</span></div>
+          <div class="metric"><strong data-count="11">11</strong><span>Research Projects</span></div>
+          <div class="metric"><strong data-count="9">9</strong><span>Achievements</span></div>
         </div>
 
         <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:20px;">
           <a class="btn btn-primary" href="#publications"><i class="bi bi-journal-text"></i> View Publications</a>
-          <a class="btn" href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-building"></i> NIES Directory</a>
+          <a class="btn" href="#projects"><i class="bi bi-diagram-3"></i> Project Experiences</a>
           <a class="btn" href="https://www.researchgate.net/profile/Annuri-Rossita" target="_blank" rel="noopener noreferrer"><i class="ai ai-researchgate-square"></i> ResearchGate</a>
         </div>
       </div>
@@ -645,146 +608,198 @@ body {
             <div class="kicker">Location & Contacts</div>
             <div style="font-weight:700; font-size:1.05rem;">Tsukuba, Ibaraki, Japan</div>
             <div class="mail-row">
-              <a href="mailto:rossita.annuri@nies.go.jp">rossita.annuri@nies.go.jp</a>
-              <button class="copy-btn" type="button" data-copy="rossita.annuri@nies.go.jp" title="Copy NIES email">Copy</button>
-            </div>
-            <div class="mail-row">
               <a href="mailto:annurirossita@gmail.com">annurirossita@gmail.com</a>
-              <button class="copy-btn" type="button" data-copy="annurirossita@gmail.com" title="Copy Gmail address">Copy</button>
+              <button class="copy-btn" type="button" data-copy="annurirossita@gmail.com" title="Copy email">Copy</button>
             </div>
           </div>
         </div>
 
         <div class="idx-grid">
-          <a class="idx-link" href="https://scholar.google.com/citations?user=U6uf_cMAAAAJ&hl=ja" target="_blank" rel="noopener noreferrer">
-            <i class="ai ai-google-scholar"></i>Scholar
+          <a class="idx-link" href="https://www.linkedin.com/in/arossita/" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-linkedin"></i>LinkedIn
           </a>
           <a class="idx-link" href="https://www.researchgate.net/profile/Annuri-Rossita" target="_blank" rel="noopener noreferrer">
             <i class="ai ai-researchgate-square"></i>ResearchGate
           </a>
+          <a class="idx-link" href="https://scholar.google.com/citations?user=U6uf_cMAAAAJ&hl=ja" target="_blank" rel="noopener noreferrer">
+            <i class="ai ai-google-scholar"></i>Scholar
+          </a>
           <a class="idx-link" href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer">
             <i class="bi bi-globe2"></i>NIES
-          </a>
-          <a class="idx-link" href="#contact">
-            <i class="bi bi-envelope"></i>Contact
           </a>
         </div>
 
         <div class="group-box">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
             <strong>Current Position</strong>
-            <span class="kicker" style="font-size:0.7rem;">Researcher</span>
+            <span class="kicker" style="font-size:0.7rem;">Sep 2023 – Now</span>
           </div>
-          <span style="color:var(--muted);">Center for Social and Environmental Systems Research · NIES</span>
+          <span style="color:var(--muted);">Postdoctoral Researcher · National Institute for Environmental Studies (NIES), Japan</span>
         </div>
 
         <div class="meta-pills">
-          <div class="meta-pill"><strong>AFOLU</strong> Mitigation</div>
-          <div class="meta-pill"><strong>AIM</strong> Modeling</div>
-          <div class="meta-pill"><strong>Peatland</strong> Ecosystems</div>
+          <div class="meta-pill"><strong>ID</strong> Native</div>
+          <div class="meta-pill"><strong>EN</strong> ITP 587</div>
+          <div class="meta-pill"><strong>12</strong> Papers</div>
         </div>
       </aside>
     </section>
 
     <!-- Education -->
     <section id="education" class="reveal">
-      <div class="sec-head"><h2>Education</h2></div>
+      <div class="sec-head"><h2>Educations</h2></div>
       <div class="card">
         <div class="timeline-item">
-          <span class="meta-tag">Doctoral Degree · Doctor of Philosophy (Ph.D.)</span>
-          <h4>Applied Climatology — Bogor Agricultural University (IPB University), Indonesia</h4>
+          <span class="meta-tag">2018 – 2023 · Graduated with Honours · GPA 4.0 / 4.0</span>
+          <h4>Doctoral Degree (Ph.D.) in Applied Climatology — IPB University</h4>
           <p style="color:var(--muted); margin:4px 0 0;">
-            Research focused on land-based climate change mitigation, tropical peatland management, carbon accounting,
-            cost-effectiveness of mitigation activities, spatial analysis of ecosystem services, and peatland restoration.
+            Majoring in Applied Climatology with focus on land-based climate change mitigation, peatland management, and ecosystem services.
           </p>
         </div>
         <div class="timeline-item">
-          <span class="meta-tag">Master's Degree · Master of Science (M.Sc.)</span>
-          <h4>Bogor Agricultural University (IPB University), Indonesia</h4>
+          <span class="meta-tag">2017 – 2020 · Graduated Cum Laude · GPA 4.0 / 4.0</span>
+          <h4>Master of Science (M.Sc.) in Applied Climatology — IPB University</h4>
           <p style="color:var(--muted); margin:4px 0 0;">
-            Science degree with focus on earth sciences, forestry, agriculture, and land-use environmental dynamics.
+            Majoring in Applied Climatology.
           </p>
         </div>
         <div class="timeline-item">
-          <span class="meta-tag">Bachelor's Degree · Bachelor of Science (B.Sc.)</span>
-          <h4>Bogor Agricultural University (IPB University), Indonesia</h4>
+          <span class="meta-tag">2012 – 2016 · Graduated Cum Laude · GPA 3.82 / 4.0</span>
+          <h4>Bachelor of Science (B.Sc.) in Applied Meteorology — IPB University</h4>
           <p style="color:var(--muted); margin:4px 0 0;">
-            Foundation in geosciences, environmental systems, and quantitative analysis.
+            Majoring in Applied Meteorology. Best graduate student of the Applied Meteorology Department (2016).
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Research & Experience -->
-    <section id="research" class="reveal">
-      <div class="sec-head"><h2>Affiliations & Research Focus</h2></div>
-      <div class="grid-2">
-        <div class="card">
-          <h3 style="margin-top:0;">Appointments & Affiliations</h3>
-          <div class="timeline-item">
-            <span class="meta-tag">Present · Tsukuba, Japan</span>
-            <h4>Postdoctoral Researcher — NIES</h4>
-            <p style="color:var(--muted); margin:0;">
-              Social Systems Division / Center for Social and Environmental Systems Research, National Institute for Environmental Studies.
-              Project: <em>Assessment of AFOLU (Agriculture, Forestry, and Other Land Use) Climate Change Mitigation Policies</em>.
-            </p>
-          </div>
-          <div class="timeline-item">
-            <span class="meta-tag">Affiliated Researcher · Bogor, Indonesia</span>
-            <h4>CCROM-SEAP — IPB University</h4>
-            <p style="color:var(--muted); margin:0;">
-              Center for Climate Risk and Opportunity Management in Southeast Asia and Pacific.
-            </p>
-          </div>
+    <!-- Work Experiences -->
+    <section id="experience" class="reveal">
+      <div class="sec-head"><h2>Work Experiences</h2></div>
+      <div class="card">
+        <div class="timeline-item">
+          <span class="meta-tag">Sep 2023 – Now · Tsukuba, Japan</span>
+          <h4>Postdoctoral Researcher — National Institute for Environmental Studies (NIES)</h4>
+          <p style="color:var(--muted); margin:4px 0 0;">
+            Conducting research on low carbon policies and mitigation co-benefits analysis, which includes food security,
+            healthy and sustainable food consumption, and ecosystem services.
+          </p>
         </div>
-
-        <div class="card">
-          <h3 style="margin-top:0;">Core Research Themes</h3>
-          <div class="timeline-item">
-            <span class="meta-tag">Policy & Modeling</span>
-            <h4>AFOLU & Macroeconomic Modeling</h4>
-            <p style="color:var(--muted); margin:0;">AIM/CGE and COMAP modeling for NDC targets, mitigation cost analysis, and decarbonization pathways.</p>
-          </div>
-          <div class="timeline-item">
-            <span class="meta-tag">Ecosystems & Carbon</span>
-            <h4>Tropical Peatlands & Forest Management</h4>
-            <p style="color:var(--muted); margin:0;">Peatland fire regimes, hydrological unit (KHG) ecosystem service valuation, and social forestry policy.</p>
-          </div>
-          <div class="timeline-item">
-            <span class="meta-tag">Food & Sustainability</span>
-            <h4>Sustainable Food Consumption</h4>
-            <p style="color:var(--muted); margin:0;">Emission projections and alignment of Indonesia's dietary trends with the Desirable Dietary Pattern (PPH).</p>
-          </div>
+        <div class="timeline-item">
+          <span class="meta-tag">2020 – Jul 2023 · Bogor, Indonesia</span>
+          <h4>Research Assistant — Climate Center Risk and Opportunity Management, IPB University</h4>
+          <p style="color:var(--muted); margin:4px 0 0;">
+            Assist proposal development process; conduct research projects with multi-disciplinary experts; manage project timeline
+            and maintain good relationships with research partners; conduct scientific writing and disseminate results at international conferences.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <span class="meta-tag">2017 – 2018 · Central Kalimantan, Indonesia</span>
+          <h4>Research and Development Staff — Katingan - Mentaya Ecosystem Restoration Project</h4>
+          <p style="color:var(--muted); margin:4px 0 0;">
+            Develop research plans and conduct peatland research and monitoring; engage with smallholder farmers and communities near the project area;
+            conduct scientific writing from research activities and disseminate results at international conferences.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Expertise / Skills -->
+    <!-- Project Experiences -->
+    <section id="projects" class="reveal">
+      <div class="sec-head">
+        <h2>Project Experiences</h2>
+        <span class="kicker">11 National & International Projects</span>
+      </div>
+      <div class="stack-list">
+        <div class="card stack-row">
+          <span class="meta-tag">2026 – Now</span>
+          <h3 style="margin:4px 0;">Multi-Country Model to Assess Climate Change Mitigation Measures in Asia and Evaluation of Japan's Role to Achieve Decarbonized Society</h3>
+          <p style="color:var(--muted); margin:0;">Quantify mutual influences among countries and clarify roles of each country in transitioning to a decarbonized society.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">2023 – Now · Contributing Researcher</span>
+          <h3 style="margin:4px 0;">AIM: Asia-Pacific Integrated Model</h3>
+          <p style="color:var(--muted); margin:0;">Assessing policy options for stabilizing global climate in the Asia-Pacific region: Indonesia case.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">Completed Apr 2025 · Contributing Researcher</span>
+          <h3 style="margin:4px 0;">Developing a Framework for the Food-Land-Energy Nexus to Support Decarbonization Studies in Selected Asian Countries</h3>
+          <p style="color:var(--muted); margin:0;">Developing framework and guidelines to facilitate the assessment of food-land-energy nexus.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">Completed Sep 2023 · Project Coordinator</span>
+          <h3 style="margin:4px 0;">IMAGINE: International Modelling Platform</h3>
+          <p style="color:var(--muted); margin:0;">Synthesize available knowledge and produce new assessments to inform the Global Stocktake (GS).</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">Completed Sep 2023 · Project Coordinator</span>
+          <h3 style="margin:4px 0;">Assessing Sectoral Perspectives on Climate Transitions to Support the Global Stocktake and Subsequent NDCs (NDC ASPECTS)</h3>
+          <p style="color:var(--muted); margin:0;">Provide cutting-edge analysis and robust scientific evidence by countries to upgrade existing NDCs.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">2021 – Completed 2022 · Contributing Researcher</span>
+          <h3 style="margin:4px 0;">Value Assessment in Forestry and Social Forestry Concessions to Support Indonesia's Nationally Determined Contributions</h3>
+          <p style="color:var(--muted); margin:0;">A robust and profitable forestry business model which aligns with national climate commitment.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">Completed 2021 · Contributing Researcher</span>
+          <h3 style="margin:4px 0;">Formulation of Indonesia FOLU Net Sink 2030 Document</h3>
+          <p style="color:var(--muted); margin:0;">The Operational Plan for Indonesia's FOLU Net Sink 2030.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">Completed 2021 · Project Coordinator</span>
+          <h3 style="margin:4px 0;">From NDCs to Pathways and Policies: IDDRI</h3>
+          <p style="color:var(--muted); margin:0;">Institute for Sustainable Development and International Relations — Support the in-country development of Long-Term Strategies (LTS).</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">Completed Jul 2022 · Contributing Researcher</span>
+          <h3 style="margin:4px 0;">FABLE Consortium (UN SDSN Association)</h3>
+          <p style="color:var(--muted); margin:0;">Advance the capacity to analyse long-term pathways toward sustainable food and land-use.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">Completed 2021 · Project Coordinator</span>
+          <h3 style="margin:4px 0;">Formulation of Indonesia's 3rd Biennial Update Report (BUR) to the UNFCCC</h3>
+          <p style="color:var(--muted); margin:0;">The updates of national greenhouse gas inventories, mitigation actions, and MRV process.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">Completed 2020 · Project Coordinator</span>
+          <h3 style="margin:4px 0;">Reference Level for Peat Restoration — Peat Restoration Agency (BRG) Republic of Indonesia</h3>
+          <p style="color:var(--muted); margin:0;">Estimating total and the contribution of emission reduction from 3R activity conducted by BRG.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hard Skills & Languages -->
     <section id="skills" class="reveal">
       <div class="sec-head">
-        <h2>Skills & Expertise</h2>
+        <h2>Hard Skills & Languages</h2>
         <div class="skill-tabs" id="skillTabs">
           <button class="chip active" data-group="all">All</button>
-          <button class="chip" data-group="policy">Climate & Policy</button>
-          <button class="chip" data-group="eco">Ecosystems</button>
-          <button class="chip" data-group="model">Modeling & Tools</button>
+          <button class="chip" data-group="spatial">Mapping & Spatial</button>
+          <button class="chip" data-group="prog">Programming & Modeling</button>
+          <button class="chip" data-group="lang">Languages</button>
         </div>
       </div>
       <div class="skill-cards" id="skillCards">
-        <article class="card" data-group="policy">
-          <span class="kicker">Climate & Policy</span>
-          <h3>Climate Change Mitigation & NDC</h3>
+        <article class="card" data-group="spatial">
+          <span class="kicker">Mapping & Spatial Analysis</span>
+          <h3>ArcMap, Google Earth Engine (GEE)</h3>
           <div class="meter"><i style="--pct:95%"></i></div>
         </article>
-        <article class="card" data-group="eco">
-          <span class="kicker">Ecosystems</span>
-          <h3>Peatland Restoration & Valuation</h3>
-          <div class="meter"><i style="--pct:94%"></i></div>
+        <article class="card" data-group="prog">
+          <span class="kicker">Modeling & Optimization</span>
+          <h3>GAMS, AIM/CGE, Ms. Office</h3>
+          <div class="meter"><i style="--pct:93%"></i></div>
         </article>
-        <article class="card" data-group="model">
-          <span class="kicker">Modeling & Tools</span>
-          <h3>AIM/CGE, COMAP & Minitab</h3>
-          <div class="meter"><i style="--pct:90%"></i></div>
+        <article class="card" data-group="prog">
+          <span class="kicker">Programming Languages</span>
+          <h3>R, Julia</h3>
+          <div class="meter"><i style="--pct:92%"></i></div>
+        </article>
+        <article class="card" data-group="lang">
+          <span class="kicker">Languages</span>
+          <h3>Bahasa Indonesia (Native), English (ITP: 587)</h3>
+          <div class="meter"><i style="--pct:95%"></i></div>
         </article>
       </div>
     </section>
@@ -792,44 +807,75 @@ body {
     <!-- Publications -->
     <section id="publications" class="reveal">
       <div class="sec-head">
-        <h2>Selected Publications</h2>
-        <span class="kicker">Articles, Chapters & Research Outputs</span>
+        <h2>Publications</h2>
+        <span class="kicker">12 Peer-Reviewed, Books & Proceedings</span>
       </div>
 
       <div class="pub-toolbar">
         <input class="pub-search" id="pubSearch" type="search" placeholder="Search title, journal, year, or co-author...">
-        <button class="chip active" data-pub-filter="all">All (8)</button>
+        <button class="chip active" data-pub-filter="all">All (12)</button>
         <button class="chip" data-pub-filter="first">First Author</button>
-        <button class="chip" data-pub-filter="recent">2025–2026</button>
+        <button class="chip" data-pub-filter="recent">2024–2026</button>
         <button class="btn" id="pubResetBtn" type="button" style="display:none;">Reset</button>
       </div>
-      <div class="pub-status" id="pubStatus">Showing 8 of 8 selected publications</div>
+      <div class="pub-status" id="pubStatus">Showing 12 of 12 publications</div>
 
       <div id="pubList">
-        <article class="pub-item" data-author="first" data-year="2026" data-doi="" data-text="2026 rossita food consumption trends indonesia desirable dietary pattern pph jurnal gizi dan pangan masui tsuchiya sekiyama">
+        <article class="pub-item" data-author="first" data-year="2026" data-doi="" data-text="2026 rossita masui tsuchiya sekiyama socioeconomic impacts sustainable food consumption net zero emission environmental research food system under review">
           <div class="pub-code">P01</div>
           <div>
-            <strong>Assessing Food Consumption Trends in Indonesia: Patterns and Challenges for Adoption of the Desirable Dietary Pattern.</strong>
+            <strong>Socioeconomic Impacts from Shifting to Sustainable Food Consumption towards Indonesia's Net Zero Emission.</strong>
             <div style="color:var(--muted); font-size:0.9rem;">
-              <strong>Rossita, A.</strong>, Masui, T., Tsuchiya, K., and Sekiyama, M. (2026) ·
-              <em>Jurnal Gizi dan Pangan</em>, 21(2), 79–88
+              <strong>Annuri Rossita</strong>, Toshihiko Masui, Kazuaki Tsuchiya, Makiko Sekiyama (2026) ·
+              <em>Environmental Research: Food System</em> [Under Review]
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2026 · Review</span>
+            <div class="cite-btns"><button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button></div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2026" data-doi="" data-text="2026 rossita masui tsuchiya sekiyama assessing food consumption trends indonesia desirable dietary pattern indonesian journal of nutrition and food">
+          <div class="pub-code">P02</div>
+          <div>
+            <strong>Assessing Food Consumption Trends in Indonesia: Historical Insights and Challenges for Adoption of the Desirable Dietary Pattern.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Annuri Rossita</strong>, Toshihiko Masui, Kazuaki Tsuchiya, Makiko Sekiyama (2026) ·
+              <em>Indonesian Journal of Nutrition and Food</em>
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2026</span>
+            <div class="cite-btns"><button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button></div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2026" data-doi="10.7226/jtfm.32.1.73" data-text="2026 rossita nurrochmat boer santoso jaya purwawangsa ekayani mutaqin kautsyar private sector sustainable oil palm plantation peat ecosystem riau jmht">
+          <div class="pub-code">P03</div>
+          <div>
+            <strong>Unlocking Private Sector Role in Supporting Sustainable Oil Palm Plantation Management in Peat Ecosystem, Riau, Indonesia.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Annuri Rossita</strong>, Dodik Ridho Nurrochmat, Rizaldi Boer, Nyoto Santoso, I Nengah Surati Jaya, Handian Purwawangsa, Meti Ekayani, Faizal Mutaqin, Muhammad Irsyad Kautsyar (2026) ·
+              <a href="https://doi.org/10.7226/jtfm.32.1.73" target="_blank" rel="noopener noreferrer" style="color:var(--accent);"><em>JMHT</em></a>
             </div>
           </div>
           <div class="pub-actions">
             <span class="badge-if">2026</span>
             <div class="cite-btns">
+              <button class="copy-btn" type="button" data-copy-doi>Copy DOI</button>
               <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
             </div>
           </div>
         </article>
 
         <article class="pub-item" data-author="first" data-year="2025" data-doi="10.1186/s13021-025-00344-x" data-text="2025 rossita boer cost analysis lucf mitigation ndc target indonesia carbon balance and management">
-          <div class="pub-code">P02</div>
+          <div class="pub-code">P04</div>
           <div>
-            <strong>Cost analysis for the implementation of LUCF mitigation toward NDC target in Indonesia.</strong>
+            <strong>Cost Analysis for the Implementation of LUCF Mitigation toward NDC Target in Indonesia.</strong>
             <div style="color:var(--muted); font-size:0.9rem;">
-              <strong>Rossita, A.</strong>, and Boer, R. (2025) ·
-              <a href="https://doi.org/10.1186/s13021-025-00344-x" target="_blank" rel="noopener noreferrer" style="color:var(--accent);"><em>Carbon Balance and Management</em></a>, 20:56
+              <strong>Annuri Rossita</strong>, Rizaldi Boer (2025) ·
+              <a href="https://doi.org/10.1186/s13021-025-00344-x" target="_blank" rel="noopener noreferrer" style="color:var(--accent);"><em>Carbon Balance and Management</em></a>
             </div>
           </div>
           <div class="pub-actions">
@@ -841,128 +887,223 @@ body {
           </div>
         </article>
 
-        <article class="pub-item" data-author="first" data-year="2024" data-doi="" data-text="2024 rossita nurrochmat boer kautsyar private sector multipurpose forest management riau jurnal manajemen hutan tropika">
-          <div class="pub-code">P03</div>
-          <div>
-            <strong>Unlocking the Private Sector Role in Supporting the Sustainable Multipurpose Forest Management in Riau, Indonesia.</strong>
-            <div style="color:var(--muted); font-size:0.9rem;">
-              <strong>Rossita, A.</strong>, Nurrochmat, D. R., Boer, R., and Kautsyar, M. I. ·
-              <em>Jurnal Manajemen Hutan Tropika (Journal of Tropical Forest Management)</em>
-            </div>
-          </div>
-          <div class="pub-actions">
-            <span class="badge-if">Journal</span>
-            <div class="cite-btns">
-              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="pub-item" data-author="co" data-year="2024" data-doi="" data-text="2024 afolu sector national decarbonization brazil india indonesia climate policy">
-          <div class="pub-code">P04</div>
+        <article class="pub-item" data-author="co" data-year="2024" data-doi="10.1080/14693062.2024.2391048" data-text="2024 svensson avashia boer rossita vishwanathan afolu sector national decarbonization brazil india indonesia climate policy">
+          <div class="pub-code">P05</div>
           <div>
             <strong>The AFOLU sector's role in national decarbonization: a comparative analysis of low-GHG development pathways in Brazil, India and Indonesia.</strong>
             <div style="color:var(--muted); font-size:0.9rem;">
-              Collaborators including <strong>Rossita, A.</strong> ·
-              <em>Climate Policy</em>
+              Svensson Johannes, Avashia Vidhee, Boer Rizaldi, ..., <strong>Rossita Annuri</strong>, Vishwanathan Saritha Sudharmma (2024) ·
+              <a href="https://doi.org/10.1080/14693062.2024.2391048" target="_blank" rel="noopener noreferrer" style="color:var(--accent);"><em>Climate Policy</em></a>
             </div>
           </div>
           <div class="pub-actions">
-            <span class="badge-if">Journal</span>
+            <span class="badge-if">2024</span>
             <div class="cite-btns">
+              <button class="copy-btn" type="button" data-copy-doi>Copy DOI</button>
               <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
             </div>
           </div>
         </article>
 
-        <article class="pub-item" data-author="first" data-year="2023" data-doi="" data-text="2023 rossita boer hein forest and land fires peatland ecosystem jambi">
-          <div class="pub-code">P05</div>
-          <div>
-            <strong>Forest and Land Fires: A Perspectives on Peatland Ecosystem Protection Management in Jambi Province.</strong>
-            <div style="color:var(--muted); font-size:0.9rem;">
-              <strong>Rossita, A.</strong>, Boer, R., and Hein, L. ·
-              <em>ResearchGate Archive</em>
-            </div>
-          </div>
-          <div class="pub-actions">
-            <span class="badge-if">Article</span>
-            <div class="cite-btns">
-              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="pub-item" data-author="first" data-year="2021" data-doi="" data-text="2021 rossita nurrochmat boer hein riqqi monetary value ecosystem services gaung batang tuaka peat hydrological unit khg riau">
+        <article class="pub-item" data-author="co" data-year="2023" data-doi="" data-text="2023 rachmat adinugroho rossita 4n concept tropical peatland restoration ghg emissions ipb press">
           <div class="pub-code">P06</div>
           <div>
-            <strong>Assessing the monetary value of ecosystem services provided by Gaung – Batang Tuaka Peat Hydrological Unit (KHG), Riau Province.</strong>
+            <strong>Promoting the 4N Concept for Tropical Peatland Restoration and Mitigating GHG emissions.</strong>
             <div style="color:var(--muted); font-size:0.9rem;">
-              <strong>Rossita, A.</strong>, Nurrochmat, D. R., Boer, R., Hein, L., and Riqqi, A. (2021) ·
-              <em>PubMed Central (PMC8555274)</em>
+              Rachmat Henti Hendalastuti, Adinugroho Wahyu Catur, ..., <strong>Annuri Rossita</strong> (2023) ·
+              <em>IPB Press</em>, Bogor, Indonesia
             </div>
           </div>
           <div class="pub-actions">
-            <span class="badge-if">2021</span>
-            <div class="cite-btns">
-              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
-            </div>
+            <span class="badge-if">2023</span>
+            <div class="cite-btns"><button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button></div>
           </div>
         </article>
 
-        <article class="pub-item" data-author="first" data-year="2020" data-doi="" data-text="2020 rossita peatland fire regime riau peat hydrological unit indonesia">
+        <article class="pub-item" data-author="first" data-year="2023" data-doi="" data-text="2023 rossita boer hein nurrochmat riqqi peatland fire regime riau peat hydrological unit forest and society">
           <div class="pub-code">P07</div>
           <div>
             <strong>Peatland fire regime across Riau peat hydrological unit, Indonesia.</strong>
             <div style="color:var(--muted); font-size:0.9rem;">
-              <strong>Rossita, A.</strong> et al. ·
-              <em>Journal Article</em>
+              <strong>Annuri Rossita</strong>, Rizaldi Boer, Lars Hein, Dodik Ridho Nurrochmat, Akhmad Riqqi (2023) ·
+              <em>Forest and Society</em>, 7(1)
             </div>
           </div>
           <div class="pub-actions">
-            <span class="badge-if">Article</span>
-            <div class="cite-btns">
-              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
-            </div>
+            <span class="badge-if">2023</span>
+            <div class="cite-btns"><button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button></div>
           </div>
         </article>
 
-        <article class="pub-item" data-author="first" data-year="2019" data-doi="" data-text="2019 rossita witono darusman risdiyanto historical peat burnt area gaung batang tuaka khg">
+        <article class="pub-item" data-author="first" data-year="2021" data-doi="" data-text="2021 rossita boer hein nurrochmat monetary value ecosystem services gaung batang tuaka khg riau heliyon">
           <div class="pub-code">P08</div>
           <div>
-            <strong>Comparative Study of Methods to Estimate Historical Peat Burnt Area in Gaung – Batang Tuaka River of Peat Hydrological Unit (KHG).</strong>
+            <strong>Assessing the Monetary Value of Ecosystem Services Provided by Gaung - Batang Tuaka Peat Hydrological Unit (KHG), Riau Province.</strong>
             <div style="color:var(--muted); font-size:0.9rem;">
-              <strong>Rossita, A.</strong>, Witono, A., Darusman, T., and Risdiyanto, I. (2019) ·
-              <em>Journal Article</em>
+              <strong>Annuri Rossita</strong>, Rizaldi Boer, Lars Hein, Dodik Ridho Nurrochmat (2021) ·
+              <em>Heliyon Journal</em>, 7(10)
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2021</span>
+            <div class="cite-btns"><button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button></div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="co" data-year="2021" data-doi="" data-text="2021 boer siagian rossita anggraeni climate ambition beyond emission numbers ddp iddri paris">
+          <div class="pub-code">P09</div>
+          <div>
+            <strong>Climate Ambition Beyond Emission Numbers (Indonesia section).</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              Rizaldi Boer, Ucok Siagian, <strong>Annuri Rossita</strong>, Lukytawati Anggraeni (2021) ·
+              <em>Deep Decarbonization Pathways (DDP) Initiative - IDDRI</em>, Paris
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2021</span>
+            <div class="cite-btns"><button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button></div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="co" data-year="2021" data-doi="" data-text="2021 boer siagian dewi rossita anggraeni immanuel policy lessons deep decarbonization ddp iddri paris">
+          <div class="pub-code">P10</div>
+          <div>
+            <strong>Policy Lessons on Deep Decarbonization (Indonesia section).</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              Rizaldi Boer, Ucok Siagian, Retno Gumilang Dewi, <strong>Annuri Rossita</strong>, Lukytawati Anggraeni, Gito Immanuel (2021) ·
+              <em>Deep Decarbonization Pathways (DDP) Initiative - IDDRI</em>, Paris
+            </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2021</span>
+            <div class="cite-btns"><button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button></div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2019" data-doi="" data-text="2019 rossita boer hein nurrochmat estimate peat burnt area gaung batang tuaka iop">
+          <div class="pub-code">P11</div>
+          <div>
+            <strong>Comparative Study of Methods to Estimate Peat Burnt Area in Gaung - Batang Tuaka River Peat Hydrological Unit.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Annuri Rossita</strong>, Rizaldi Boer, Lars Hein, Dodik Ridho Nurrochmat (2019) ·
+              <em>IOP Conference Proceedings: Earth and Environmental Science</em>, 363
             </div>
           </div>
           <div class="pub-actions">
             <span class="badge-if">2019</span>
-            <div class="cite-btns">
-              <button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button>
+            <div class="cite-btns"><button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button></div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-author="first" data-year="2018" data-doi="" data-text="2018 rossita witono darusman lestari risdiyanto water table depth enso tropical peat swamp katingan iop">
+          <div class="pub-code">P12</div>
+          <div>
+            <strong>Water table depth fluctuations during ENSO phenomenon on different tropical peat swamp forest land covers in Katingan, Indonesia.</strong>
+            <div style="color:var(--muted); font-size:0.9rem;">
+              <strong>Annuri Rossita</strong>, Aryo Witono, Taryono Darusman, Dwi Puji Lestari, Idung Risdiyanto (2018) ·
+              <em>IOP Conference Proceedings: Earth and Environmental Science</em>, 129(1)
             </div>
+          </div>
+          <div class="pub-actions">
+            <span class="badge-if">2018</span>
+            <div class="cite-btns"><button class="copy-btn" type="button" data-cite-open="bibtex">Cite</button></div>
           </div>
         </article>
       </div>
+
+      <!-- Online Articles -->
+      <div class="sec-head" style="margin-top:34px;">
+        <h3 style="font-family:'Fraunces',serif; margin:0;">Online Articles</h3>
+        <span class="kicker">Science Communication</span>
+      </div>
+      <div class="stack-list">
+        <div class="card stack-row">
+          <span class="meta-tag">2023 · Forest Digest</span>
+          <div style="font-weight:700; margin:2px 0;">
+            <a href="https://www.forestdigest.com/detail/2368/restorasi-gambut-rendah-emisi" target="_blank" rel="noopener noreferrer" style="color:var(--accent); text-decoration:none;">Inovasi Restorasi Rawa Gambut Rendah Emisi</a>
+          </div>
+          <p style="color:var(--muted); margin:0; font-size:0.9rem;">Wahyu Catur Adinugroho, <strong>Annuri Rossita</strong>, Bastoni Brata, Purwanto B. Santoso, Maman Turjaman.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">2021 · IDDRI</span>
+          <div style="font-weight:700; margin:2px 0;">
+            <a href="https://www.iddri.org/en/publications-and-events/blog-post/indonesia-joins-leading-countries-net-zero-emission-long-term" target="_blank" rel="noopener noreferrer" style="color:var(--accent); text-decoration:none;">Indonesia joins leading countries with net-zero emission Long-Term Strategy</a>
+          </div>
+          <p style="color:var(--muted); margin:0; font-size:0.9rem;">Rizaldi Boer, Ucok Siagian, Retno Gumilang Dewi, <strong>Annuri Rossita</strong>, Lukytawati Anggraeni, Gito Immanuel.</p>
+        </div>
+        <div class="card stack-row">
+          <span class="meta-tag">2020 · The Conversation</span>
+          <div style="font-weight:700; margin:2px 0;">
+            <a href="https://theconversation.com/despite-clear-skies-during-the-pandemic-greenhouse-gas-emissions-are-still-rising-137809" target="_blank" rel="noopener noreferrer" style="color:var(--accent); text-decoration:none;">Despite clear skies during the pandemic, greenhouse gas emissions are still rising</a>
+          </div>
+          <p style="color:var(--muted); margin:0; font-size:0.9rem;"><strong>Annuri Rossita</strong>.</p>
+        </div>
+      </div>
     </section>
 
-    <!-- Talks & Lectures -->
+    <!-- International Events & Lectures -->
     <section id="talks" class="reveal">
-      <div class="sec-head"><h2>Lectures & Presentations</h2></div>
+      <div class="sec-head"><h2>Events & Research Lectures</h2></div>
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-top:0;">International Event Participation</h3>
+          <div class="timeline-item"><span class="meta-tag">2026 · Tsukuba, Japan (Speaker & Poster)</span><p style="margin:2px 0 0;"><strong>32nd AIM International Workshop</strong> — <em>"The Role of Indonesia's Social Forestry in Achieving Net Zero"</em> & poster <em>"Macroeconomic Effects of Climate Change on Rice Yield in Indonesia"</em>.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2026 · Lake Biwa, Shiga, Japan (Participant)</span><p style="margin:2px 0 0;">SEEPS Summer Camp 2026.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2026 · IPB University, Hybrid (Lecturer)</span><p style="margin:2px 0 0;">Summer Course <em>"Climate Resilience Academy: Understanding Risk and Vulnerability"</em>.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2026 · IPB University, Bogor (Speaker)</span><p style="margin:2px 0 0;">Webinar <em>"Knowledge Sharing on the AIM for Supporting Decarbonization Policy in Indonesia"</em>.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2025 · Jakarta, Indonesia (Oral)</span><p style="margin:2px 0 0;">1st WRI Young Environmental Scientist Conference (YES).</p></div>
+          <div class="timeline-item"><span class="meta-tag">2025 · Sarawak, Malaysia (Oral)</span><p style="margin:2px 0 0;">11th International Conference on Low Carbon Asia.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2025 · Phnom Penh, Cambodia (Speaker)</span><p style="margin:2px 0 0;">22nd Workshop on Greenhouse Gas Inventories in Asia (WGIA).</p></div>
+          <div class="timeline-item"><span class="meta-tag">2025 · Tsukuba, Japan (Poster)</span><p style="margin:2px 0 0;">31st AIM International Workshop.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2024 · Yonsei Univ., South Korea (Poster)</span><p style="margin:2px 0 0;">IAMC Annual Meeting — Carbon Emissions Intensity from International Trade.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2024 · Dalian, China (Oral)</span><p style="margin:2px 0 0;">10th International Conference on Low Carbon Asia.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2024 · Tsukuba, Japan (Poster)</span><p style="margin:2px 0 0;">30th AIM International Workshop.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2023 · Tsukuba, Balikpapan, Vienna, Paris</span><p style="margin:2px 0 0;">29th AIM Workshop; 9th Indonesian-American KFOSS (AIPI); EGU Vienna; NDC ASPECT Project Meeting Paris; Intensive AIM Training NIES.</p></div>
+          <div class="timeline-item"><span class="meta-tag">2015 – 2022</span><p style="margin:2px 0 0;">Asia Flux 2022 (Kuching); Global Climate Action Summit 2018 (San Francisco); ASEAN Power Shift 2015 (Singapore).</p></div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0;">Lectures for Training & Capacity Building</h3>
+          <div class="timeline-item">
+            <span class="meta-tag">2026 · OECC & JICA Training</span>
+            <p style="margin:2px 0 0;"><em>"Quantifying the Achievement of Long-Term Strategic Goals (Introduction to the AIM Model)"</em> — AIM/CGE-Based Policy Impact Assessment for Low-Carbon and Resilient Food Systems, Forests, and Land Use in Indonesia.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="meta-tag">2026 · AHEAD50 Invitation Program, Japan</span>
+            <p style="margin:2px 0 0;"><em>"Application of the AIM/CGE Model for Policy Assessment toward a Resilient AFOLU Sector in Indonesia"</em>.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="meta-tag">2025 · JICA MRV Training</span>
+            <p style="margin:2px 0 0;"><em>"Implementation and Advancement of the MRV System"</em> — Scenario Analysis using AIM Indonesia: Sustainable Food Consumption under Net Zero Vision.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="meta-tag">2024 · JICA NDC Training</span>
+            <p style="margin:2px 0 0;"><em>"Capacity Development for Progression of Nationally Determined Contribution under the Paris Agreement"</em>.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="meta-tag">2024 · IBAQ Seminar</span>
+            <p style="margin:2px 0 0;"><em>"Co-benefit Approach"</em> — Indonesia's Low Carbon Assessment on Land and Food System (AIM Activities in Indonesia).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="awards" class="reveal">
+      <div class="sec-head">
+        <h2>Achievements</h2>
+        <span class="kicker">Awards, Fellowships & Grants</span>
+      </div>
       <div class="card">
-        <div class="timeline-item">
-          <span class="meta-tag">2026 · Presentation</span>
-          <h4>Emission Projections using the Asia-Pacific Integrated Model (AIM): A Case Study on Indonesia's Sustainable Food Consumption</h4>
-          <p style="color:var(--muted); margin:0;">
-            Summer Course Program 2026: <em>"Climate Resilience Academy: Understanding Risk and Vulnerability"</em>.
-          </p>
-        </div>
-        <div class="timeline-item">
-          <span class="meta-tag">2026 · Research Lecture</span>
-          <h4>AIM/CGE Application to Analyze Sustainable Food Consumption and Social Forestry Policy in Indonesia</h4>
-          <p style="color:var(--muted); margin:0;">
-            <em>Knowledge Sharing on the Asia-Pacific Integrated Model (AIM) for Supporting Decarbonization Policy in Indonesia</em>.
-          </p>
-        </div>
+        <div class="timeline-item"><span class="meta-tag">2026</span><p style="margin:2px 0 0;"><strong>1st Best Poster</strong> at 32nd AIM International Workshop by NIES Japan.</p></div>
+        <div class="timeline-item"><span class="meta-tag">2026 – 2028</span><p style="margin:2px 0 0;"><strong>Selected for 2nd Cohort</strong> for UN Food System Young Leadership Program (YLP).</p></div>
+        <div class="timeline-item"><span class="meta-tag">2024</span><p style="margin:2px 0 0;"><strong>Best Oral Presenter</strong> at ICLCA 2024, Dalian University of Technology, China.</p></div>
+        <div class="timeline-item"><span class="meta-tag">2024</span><p style="margin:2px 0 0;"><strong>2nd Best Poster</strong> at 30th AIM International Workshop by NIES Japan.</p></div>
+        <div class="timeline-item"><span class="meta-tag">2022</span><p style="margin:2px 0 0;"><strong>Allan Robertson Grants</strong> from the International Peatland Society (IPS).</p></div>
+        <div class="timeline-item"><span class="meta-tag">2021</span><p style="margin:2px 0 0;"><strong>#PEATNEEDS Micro-Funding</strong> for peatland researchers by Peatland ECR.</p></div>
+        <div class="timeline-item"><span class="meta-tag">2017</span><p style="margin:2px 0 0;"><strong>PMDSU Scholarship</strong> for joint master-doctoral program by Ministry of Education.</p></div>
+        <div class="timeline-item"><span class="meta-tag">2017</span><p style="margin:2px 0 0;"><strong>Best Presenter</strong> at ICCC conference by Sebelas Maret University.</p></div>
+        <div class="timeline-item"><span class="meta-tag">2016</span><p style="margin:2px 0 0;"><strong>Best Graduate Student</strong> of the Applied Meteorology Department, IPB University.</p></div>
       </div>
     </section>
 
@@ -972,10 +1113,13 @@ body {
       <div class="card" style="display:flex; flex-wrap:wrap; gap:20px; justify-content:space-between; align-items:center;">
         <div>
           <div><strong>Institution:</strong> National Institute for Environmental Studies (NIES), Tsukuba, Ibaraki, Japan</div>
-          <div><strong>Email:</strong> <a href="mailto:rossita.annuri@nies.go.jp">rossita.annuri@nies.go.jp</a> · <a href="mailto:annurirossita@gmail.com">annurirossita@gmail.com</a></div>
-          <div><strong>Profiles:</strong> <a href="https://scholar.google.com/citations?user=U6uf_cMAAAAJ&hl=ja" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="https://www.researchgate.net/profile/Annuri-Rossita" target="_blank" rel="noopener noreferrer">ResearchGate</a> · <a href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer">NIES Directory</a></div>
+          <div><strong>Email:</strong> <a href="mailto:annurirossita@gmail.com">annurirossita@gmail.com</a></div>
+          <div><strong>Profiles:</strong> <a href="https://www.linkedin.com/in/arossita/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Annuri-Rossita" target="_blank" rel="noopener noreferrer">ResearchGate</a> · <a href="https://scholar.google.com/citations?user=U6uf_cMAAAAJ&hl=ja" target="_blank" rel="noopener noreferrer">Google Scholar</a></div>
         </div>
-        <a class="btn btn-primary" href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Open NIES Profile</a>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+          <a class="btn" href="assets/cv.pdf" download><i class="bi bi-download"></i> Download CV (PDF)</a>
+          <a class="btn btn-primary" href="https://www.nies.go.jp/en/research/researchers/302439.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Open NIES Profile</a>
+        </div>
       </div>
     </section>
   </main>
@@ -987,11 +1131,13 @@ body {
     </div>
     <input class="cmd-input" id="cmdInput" type="search" placeholder="Filter section...">
     <div class="cmd-list" id="cmdList">
-      <a href="#education">Education (IPB University)</a>
-      <a href="#research">Affiliations & Research Focus (NIES)</a>
-      <a href="#skills">Skills & Expertise</a>
-      <a href="#publications">Selected Publications (P01–P08)</a>
-      <a href="#talks">Lectures & Presentations (2026)</a>
+      <a href="#education">Educations (IPB University)</a>
+      <a href="#experience">Work Experiences (NIES, CCROM, Katingan)</a>
+      <a href="#projects">Project Experiences (11 Projects)</a>
+      <a href="#skills">Hard Skills & Languages</a>
+      <a href="#publications">Publications (P01–P12 & Online Articles)</a>
+      <a href="#talks">Events & Research Lectures</a>
+      <a href="#awards">Achievements (9 Awards & Grants)</a>
       <a href="#contact">Contact</a>
     </div>
   </dialog>
@@ -1023,7 +1169,7 @@ body {
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <footer>
-    <span>© Annuri Rossita · National Institute for Environmental Studies (NIES)</span>
+    <span>© Annuri Rossita · CV updated October 30, 2026</span>
     <span>Press <kbd>Ctrl+K</kbd> for quick jump</span>
   </footer>
 
@@ -1092,7 +1238,7 @@ body {
         });
       });
 
-      const terms = ["AFOLU Mitigation", "Tropical Peatlands", "AIM/CGE Modeling", "Ecosystem Services", "Sustainable Food Systems"];
+      const terms = ["AFOLU Mitigation", "Co-Benefit Analysis", "Tropical Peatlands", "AIM/CGE Modeling", "Sustainable Food Systems"];
       const target = document.getElementById("typedTarget");
       const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (reducedMotion) {
@@ -1286,13 +1432,13 @@ body {
           const filterOk =
             pubFilter === "all" ||
             (pubFilter === "first" && item.dataset.author === "first") ||
-            (pubFilter === "recent" && year >= 2025);
+            (pubFilter === "recent" && year >= 2024);
           const textOk = !q || item.dataset.text.includes(q) || item.textContent.toLowerCase().includes(q);
           const visible = filterOk && textOk;
           item.style.display = visible ? "" : "none";
           if (visible) shown++;
         });
-        pubStatus.textContent = `Showing ${shown} of ${pubItems.length} selected publications`;
+        pubStatus.textContent = `Showing ${shown} of ${pubItems.length} publications`;
         pubResetBtn.style.display = (q || pubFilter !== "all") ? "" : "none";
       };
 
