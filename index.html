@@ -55,21 +55,13 @@
       margin: 0;
       font-family: "Plus Jakarta Sans", system-ui, sans-serif;
       background-color: var(--bg);
-      background-image:
-        radial-gradient(circle at 10% 8%, color-mix(in srgb, var(--accent) 12%, transparent) 0%, transparent 45%),
-        radial-gradient(circle at 90% 14%, color-mix(in srgb, var(--accent-2) 14%, transparent) 0%, transparent 42%),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150' fill='none'%3E%3Cg stroke='%231b5e3c' stroke-opacity='0.16' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M32 136 C36 96, 48 64, 68 28'/%3E%3Cpath d='M42 94 C28 84, 22 72, 22 60'/%3E%3Cpath d='M48 74 C64 66, 72 54, 74 42'/%3E%3Cpath d='M118 132 C112 94, 102 62, 86 30'/%3E%3Cpath d='M108 90 C122 80, 128 68, 128 56'/%3E%3Cpath d='M102 70 C86 62, 78 50, 76 38'/%3E%3C/g%3E%3Cg fill='%23c9973b' fill-opacity='0.22'%3E%3Cellipse cx='56' cy='46' rx='4.2' ry='8.5' transform='rotate(-28 56 46)'/%3E%3Cellipse cx='66' cy='38' rx='4' ry='8' transform='rotate(18 66 38)'/%3E%3Cellipse cx='64' cy='58' rx='4' ry='8' transform='rotate(28 64 58)'/%3E%3Cellipse cx='96' cy='48' rx='4.2' ry='8.5' transform='rotate(28 96 48)'/%3E%3Cellipse cx='86' cy='40' rx='4' ry='8' transform='rotate(-18 86 40)'/%3E%3Cellipse cx='88' cy='60' rx='4' ry='8' transform='rotate(-28 88 60)'/%3E%3C/g%3E%3C/svg%3E");
-      background-size: auto, auto, 150px 150px;
       color: var(--ink);
       line-height: 1.65;
       transition: background 350ms var(--ease), color 350ms var(--ease);
     }
 
     [data-theme="dark"] body {
-      background-image:
-        radial-gradient(circle at 10% 8%, color-mix(in srgb, var(--accent) 14%, transparent) 0%, transparent 45%),
-        radial-gradient(circle at 90% 14%, color-mix(in srgb, var(--accent-2) 12%, transparent) 0%, transparent 42%),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150' fill='none'%3E%3Cg stroke='%2352b788' stroke-opacity='0.18' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M32 136 C36 96, 48 64, 68 28'/%3E%3Cpath d='M42 94 C28 84, 22 72, 22 60'/%3E%3Cpath d='M48 74 C64 66, 72 54, 74 42'/%3E%3Cpath d='M118 132 C112 94, 102 62, 86 30'/%3E%3Cpath d='M108 90 C122 80, 128 68, 128 56'/%3E%3Cpath d='M102 70 C86 62, 78 50, 76 38'/%3E%3C/g%3E%3Cg fill='%23e0b863' fill-opacity='0.24'%3E%3Cellipse cx='56' cy='46' rx='4.2' ry='8.5' transform='rotate(-28 56 46)'/%3E%3Cellipse cx='66' cy='38' rx='4' ry='8' transform='rotate(18 66 38)'/%3E%3Cellipse cx='64' cy='58' rx='4' ry='8' transform='rotate(28 64 58)'/%3E%3Cellipse cx='96' cy='48' rx='4.2' ry='8.5' transform='rotate(28 96 48)'/%3E%3Cellipse cx='86' cy='40' rx='4' ry='8' transform='rotate(-18 86 40)'/%3E%3Cellipse cx='88' cy='60' rx='4' ry='8' transform='rotate(-28 88 60)'/%3E%3C/g%3E%3C/svg%3E");
+      background-color: var(--bg);
     }
 
     img, .photo-frame, .dock-avatar, dialog.photo-modal img {
@@ -79,7 +71,7 @@
       -webkit-touch-callout: none;
     }
 
-    /* === Rice Field & Farmer Pop-Up Layer === */
+    /* === Rice Field & Paddy Pop-Up Layer === */
     .flora-layer {
       position: fixed;
       inset: 0;
@@ -130,45 +122,6 @@
     [data-theme="dark"] .flora .grain { fill: #d9a036; stroke: #6e4e12; }
     [data-theme="dark"] .flora .grain-soft { fill: #f0cb6f; stroke: #7d5918; }
 
-    .farmer-wrap {
-      position: absolute;
-      bottom: 8px;
-      width: clamp(92px, 8.5vw, 128px);
-      height: auto;
-      opacity: 0;
-      filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.16));
-      transform-origin: bottom center;
-    }
-
-    .farmer-left {
-      left: clamp(78px, 8vw, 138px);
-      animation: farmerPop 850ms cubic-bezier(0.22, 1, 0.36, 1) 550ms forwards;
-    }
-
-    .farmer-right {
-      right: clamp(78px, 8vw, 138px);
-      transform: scaleX(-1);
-      animation: farmerPopRight 850ms cubic-bezier(0.22, 1, 0.36, 1) 700ms forwards;
-    }
-
-    .farmer-body {
-      transform-origin: 60px 108px;
-      animation: farmerTend 3.6s ease-in-out infinite;
-    }
-    .farmer-right .farmer-body { animation-delay: 1.4s; }
-
-    .farmer-arm {
-      transform-origin: 66px 72px;
-      animation: farmerArmMove 1.8s ease-in-out infinite;
-    }
-
-    .farmer-hat { fill: #d4a34a; stroke: #7a541a; stroke-width: 1.8; }
-    .farmer-shirt { fill: var(--accent); }
-    .farmer-pants { fill: #2b3a30; }
-    .farmer-skin { fill: #c68652; }
-    [data-theme="dark"] .farmer-hat { fill: #e0b863; stroke: #5a3d10; }
-    [data-theme="dark"] .farmer-pants { fill: #1c2921; }
-
     @keyframes floraPopLeft {
       from { opacity: 0; transform: translate(-24px, 70px) scale(0.8) rotate(-6deg); }
       to   { opacity: 0.96; transform: translate(0, 0) scale(1) rotate(0deg); }
@@ -185,29 +138,13 @@
       0%, 100% { transform: scaleX(-1) rotate(0deg); }
       50%      { transform: scaleX(-1) rotate(2.8deg); }
     }
-    @keyframes farmerPop {
-      from { opacity: 0; transform: translateY(36px) scale(0.85); }
-      to   { opacity: 1; transform: translateY(0) scale(1); }
-    }
-    @keyframes farmerPopRight {
-      from { opacity: 0; transform: translateY(36px) scaleX(-0.85) scaleY(0.85); }
-      to   { opacity: 1; transform: translateY(0) scaleX(-1) scaleY(1); }
-    }
-    @keyframes farmerTend {
-      0%, 100% { transform: rotate(0deg); }
-      50%      { transform: rotate(10deg); }
-    }
-    @keyframes farmerArmMove {
-      0%, 100% { transform: rotate(-6deg); }
-      50%      { transform: rotate(16deg); }
-    }
 
     @media (prefers-reduced-motion: reduce) {
-      .flora-left, .flora-right, .farmer-wrap, .farmer-body, .farmer-arm {
+      .flora-left, .flora-right {
         animation: none;
         opacity: 0.95;
       }
-      .flora-right, .farmer-right { transform: scaleX(-1); }
+      .flora-right { transform: scaleX(-1); }
     }
 
     @media (max-width: 1200px) {
@@ -451,7 +388,7 @@
 </head>
 
 <body>
-  <!-- Rice Field, Prominent Paddy & Farmer Animation Layer -->
+  <!-- Rice Field & Paddy Animation Layer -->
   <div class="flora-layer" aria-hidden="true">
     <svg class="paddy-hills" viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M0 78 C240 28, 480 108, 760 60 C1020 18, 1240 84, 1440 48 L1440 120 L0 120 Z" fill="currentColor"/>
@@ -487,21 +424,6 @@
       </g>
     </svg>
 
-    <svg class="farmer-wrap farmer-left" viewBox="0 0 130 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M52 108 L46 144" stroke="currentColor" stroke-width="11" stroke-linecap="round" class="farmer-pants"/>
-      <path d="M68 108 L76 144" stroke="currentColor" stroke-width="11" stroke-linecap="round" class="farmer-pants"/>
-      <g class="farmer-body">
-        <rect x="44" y="66" width="32" height="44" rx="14" class="farmer-shirt"/>
-        <circle cx="62" cy="54" r="12" class="farmer-skin"/>
-        <path d="M26 52 L62 28 L98 52 Z" class="farmer-hat"/>
-        <ellipse cx="62" cy="52" rx="36" ry="5" fill="#b88632" opacity="0.5"/>
-        <g class="farmer-arm">
-          <path d="M66 74 L94 94" stroke="#c68652" stroke-width="8" stroke-linecap="round"/>
-          <path d="M94 94 C104 88, 112 96, 108 108" stroke="#cbd5e1" stroke-width="3.5" stroke-linecap="round" fill="none"/>
-        </g>
-      </g>
-    </svg>
-
     <svg class="flora flora-right" viewBox="0 0 280 380" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M58 380 C66 270, 82 162, 152 54" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
       <path d="M44 380 C38 292, 26 210, 6 142" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" opacity="0.9"/>
@@ -528,21 +450,6 @@
         <ellipse cx="214" cy="130" rx="6" ry="12.5" transform="rotate(-5 214 130)" class="grain-soft"/>
         <ellipse cx="230" cy="136" rx="6" ry="12.5" transform="rotate(52 230 136)" class="grain"/>
         <ellipse cx="238" cy="114" rx="6" ry="12" transform="rotate(32 238 114)" class="grain"/>
-      </g>
-    </svg>
-
-    <svg class="farmer-wrap farmer-right" viewBox="0 0 130 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M52 108 L46 144" stroke="currentColor" stroke-width="11" stroke-linecap="round" class="farmer-pants"/>
-      <path d="M68 108 L76 144" stroke="currentColor" stroke-width="11" stroke-linecap="round" class="farmer-pants"/>
-      <g class="farmer-body">
-        <rect x="44" y="66" width="32" height="44" rx="14" class="farmer-shirt"/>
-        <circle cx="62" cy="54" r="12" class="farmer-skin"/>
-        <path d="M26 52 L62 28 L98 52 Z" class="farmer-hat"/>
-        <ellipse cx="62" cy="52" rx="36" ry="5" fill="#b88632" opacity="0.5"/>
-        <g class="farmer-arm">
-          <path d="M66 74 L94 94" stroke="#c68652" stroke-width="8" stroke-linecap="round"/>
-          <path d="M94 94 C104 88, 112 96, 108 108" stroke="#cbd5e1" stroke-width="3.5" stroke-linecap="round" fill="none"/>
-        </g>
       </g>
     </svg>
   </div>
